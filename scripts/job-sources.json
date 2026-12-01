@@ -28,6 +28,13 @@
     "area": "AI"
   },
   {
+    "company": "Appnovation",
+    "domain": "together.ai",
+    "ats": "greenhouse",
+    "board": "appnovation",
+    "area": "AI"
+  },
+  {
     "company": "Appzen",
     "domain": "asana.com",
     "ats": "lever",
@@ -92,7 +99,7 @@
   },
   {
     "company": "Calm",
-    "domain": "harvey.ai",
+    "domain": "calm.com",
     "ats": "greenhouse",
     "board": "calm",
     "area": "AI"
@@ -154,13 +161,6 @@
     "area": "AI"
   },
   {
-    "company": "Cohere",
-    "domain": "cohere.com",
-    "ats": "ashby",
-    "board": "cohere",
-    "area": "AI"
-  },
-  {
     "company": "Commure",
     "domain": "commure.com",
     "ats": "ashby",
@@ -217,13 +217,6 @@
     "area": "AI"
   },
   {
-    "company": "Designworkstalent",
-    "domain": "notion.so",
-    "ats": "ashby",
-    "board": "designworkstalent",
-    "area": "AI"
-  },
-  {
     "company": "Doji",
     "domain": "doji.art",
     "ats": "ashby",
@@ -232,7 +225,7 @@
   },
   {
     "company": "Dorsia",
-    "domain": "figma.com",
+    "domain": "robinhood.com",
     "ats": "greenhouse",
     "board": "dorsia",
     "area": "AI"
@@ -245,10 +238,10 @@
     "area": "AI"
   },
   {
-    "company": "Earnin",
-    "domain": "earnin.com",
+    "company": "Edmentum",
+    "domain": "brex.com",
     "ats": "greenhouse",
-    "board": "earnin",
+    "board": "edmentum",
     "area": "AI"
   },
   {
@@ -312,13 +305,6 @@
     "domain": "finout.com",
     "ats": "ashby",
     "board": "finout",
-    "area": "AI"
-  },
-  {
-    "company": "Freehand",
-    "domain": "robinhood.com",
-    "ats": "ashby",
-    "board": "freehand",
     "area": "AI"
   },
   {
@@ -518,6 +504,20 @@
     "area": "AI"
   },
   {
+    "company": "Neuralconcept",
+    "domain": "neuralconcept.com",
+    "ats": "ashby",
+    "board": "neuralconcept",
+    "area": "AI"
+  },
+  {
+    "company": "Neurophos",
+    "domain": "pika.art",
+    "ats": "ashby",
+    "board": "neurophos",
+    "area": "AI"
+  },
+  {
     "company": "Neye Systems Inc.",
     "domain": "modal.com",
     "ats": "lever",
@@ -554,7 +554,7 @@
   },
   {
     "company": "Okx",
-    "domain": "figma.com",
+    "domain": "asana.com",
     "ats": "greenhouse",
     "board": "okx",
     "area": "AI"
@@ -665,24 +665,10 @@
     "area": "AI"
   },
   {
-    "company": "Reflectionai",
-    "domain": "reflectionai.com",
-    "ats": "ashby",
-    "board": "reflectionai",
-    "area": "AI"
-  },
-  {
     "company": "Revel",
-    "domain": "runwayml.com",
+    "domain": "pinterest.com",
     "ats": "ashby",
     "board": "revel",
-    "area": "AI"
-  },
-  {
-    "company": "Rho",
-    "domain": "mercor.com",
-    "ats": "ashby",
-    "board": "rho",
     "area": "AI"
   },
   {
@@ -715,14 +701,14 @@
   },
   {
     "company": "Saigroup",
-    "domain": "saigroup.com",
+    "domain": "figma.com",
     "ats": "greenhouse",
     "board": "saigroup",
     "area": "AI"
   },
   {
     "company": "Samsungsemiconductor",
-    "domain": "pinterest.com",
+    "domain": "mercor.com",
     "ats": "greenhouse",
     "board": "samsungsemiconductor",
     "area": "AI"
@@ -749,13 +735,6 @@
     "area": "AI"
   },
   {
-    "company": "Siftstack",
-    "domain": "siftstack.com",
-    "ats": "ashby",
-    "board": "siftstack",
-    "area": "AI"
-  },
-  {
     "company": "Sigma Computing",
     "domain": "sigmacomputing.com",
     "ats": "greenhouse",
@@ -778,7 +757,7 @@
   },
   {
     "company": "Socure",
-    "domain": "robinhood.com",
+    "domain": "socure.com",
     "ats": "ashby",
     "board": "socure",
     "area": "AI"
@@ -876,9 +855,16 @@
   },
   {
     "company": "Viggle",
-    "domain": "palantir.com",
+    "domain": "viggle.com",
     "ats": "ashby",
     "board": "viggle",
+    "area": "AI"
+  },
+  {
+    "company": "Vise",
+    "domain": "runwayml.com",
+    "ats": "ashby",
+    "board": "vise",
     "area": "AI"
   },
   {
@@ -897,7 +883,7 @@
   },
   {
     "company": "Within.ai",
-    "domain": "pinterest.com",
+    "domain": "noise.xyz",
     "ats": "ashby",
     "board": "within.ai",
     "area": "AI"
