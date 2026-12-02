@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T04:28:06.146Z",
+  "generatedAt": "2026-12-02T12:15:58.382Z",
   "counts": {
-    "ats": 396,
-    "merged": 395,
-    "verified": 395,
+    "ats": 450,
+    "merged": 448,
+    "verified": 448,
     "dropped": 0
   },
-  "sources": 132
+  "sources": 143
 }
