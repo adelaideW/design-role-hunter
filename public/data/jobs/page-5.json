@@ -1,5 +1,89 @@
 [
   {
+    "id": 1578441906,
+    "company": "Endorlabs",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=benchling.com",
+    "role": "Staff Product (UX) Designer",
+    "location": "Palo Alto, CA",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/endorlabs/jobs/4751731005",
+    "postedAt": "2026-11-23T15:50:36-05:00",
+    "postedDays": 11,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1462100096,
+    "company": "Figma",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "role": "Manager, Software Engineering - AI Design Systems",
+    "location": "San Francisco, CA • New York, NY • United States",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
+    "postedAt": "2026-11-23T14:28:10-05:00",
+    "postedDays": 11,
+    "source": "greenhouse"
+  },
+  {
+    "id": 252773391,
+    "company": "Reddit",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=reddit.com",
+    "role": "Senior Product Designer, Ads",
+    "location": "Remote - United States",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8201913",
+    "postedAt": "2026-11-23T11:30:54-05:00",
+    "postedDays": 11,
+    "source": "greenhouse"
+  },
+  {
+    "id": 2070640129,
+    "company": "Reddit",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=reddit.com",
+    "role": "Staff Product Designer, Growth",
+    "location": "Remote - United States",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/7701558",
+    "postedAt": "2026-11-23T11:30:54-05:00",
+    "postedDays": 11,
+    "source": "greenhouse"
+  },
+  {
+    "id": 214942328,
+    "company": "Reddit",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=reddit.com",
+    "role": "Staff Software Engineer, Android Design System",
+    "location": "Remote - United States",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636",
+    "postedAt": "2026-11-23T11:30:54-05:00",
+    "postedDays": 11,
+    "source": "greenhouse"
+  },
+  {
+    "id": 2087491955,
+    "company": "Rula",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=rula.com",
+    "role": "Senior Product Designer - Patient Matching",
+    "location": "Remote - United States",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f",
+    "postedAt": "2026-11-23T21:24:27.593+00:00",
+    "postedDays": 11,
+    "source": "ashby"
+  },
+  {
+    "id": 130121218,
+    "company": "Voyagertechnologiesinc",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=mercor.com",
+    "role": "Senior Designer, Brand and Motion",
+    "location": "Los Angelas, CA",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4505622009",
+    "postedAt": "2026-11-22T23:48:16-05:00",
+    "postedDays": 11,
+    "source": "greenhouse"
+  },
+  {
     "id": 783945300,
     "company": "Harvey",
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
@@ -8,7 +92,43 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/harvey/1d43719f-da4a-4cb8-8865-d971107bd1f2",
     "postedAt": "2026-11-21T00:23:19.346+00:00",
-    "postedDays": 12,
+    "postedDays": 13,
+    "source": "ashby"
+  },
+  {
+    "id": 1533209288,
+    "company": "Braze",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=braze.com",
+    "role": "Senior Product Designer, Data",
+    "location": "Vancouver",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/braze/jobs/8223381",
+    "postedAt": "2026-11-20T11:35:47-05:00",
+    "postedDays": 14,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1516985762,
+    "company": "Braze",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=braze.com",
+    "role": "Senior Product Designer, Data",
+    "location": "Toronto",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/braze/jobs/8211012",
+    "postedAt": "2026-11-20T11:35:47-05:00",
+    "postedDays": 14,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1324833852,
+    "company": "Nubank",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
+    "role": "Head of Design, Global App Platforms",
+    "location": "Palo Alto",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/nubank/f259b325-0d6f-462f-96c5-da0e51ca9d0e",
+    "postedAt": "2026-11-20T04:55:55.259+00:00",
+    "postedDays": 14,
     "source": "ashby"
   },
   {
@@ -20,7 +140,7 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8070690?t=gh_src=&gh_jid=8070690",
     "postedAt": "2026-11-20T14:47:05-05:00",
-    "postedDays": 12,
+    "postedDays": 14,
     "source": "greenhouse"
   },
   {
@@ -32,19 +152,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/temporal/255057fe-6618-4d6a-8b80-090ce34b7228",
     "postedAt": "2026-11-20T16:28:11.992+00:00",
-    "postedDays": 12,
-    "source": "ashby"
-  },
-  {
-    "id": 1324833852,
-    "company": "Nubank",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
-    "role": "Head of Design, Global App Platforms",
-    "location": "Palo Alto",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/nubank/f259b325-0d6f-462f-96c5-da0e51ca9d0e",
-    "postedAt": "2026-11-20T04:55:55.259+00:00",
-    "postedDays": 13,
+    "postedDays": 14,
     "source": "ashby"
   },
   {
@@ -56,31 +164,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/openai/919b3666-14c2-4c70-b28c-7a49fedc418e",
     "postedAt": "2026-11-19T17:38:47.691+00:00",
-    "postedDays": 13,
-    "source": "ashby"
-  },
-  {
-    "id": 1147556025,
-    "company": "Kraken.com",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=coinbase.com",
-    "role": "Sr Staff Product Designer - Krak",
-    "location": "United States",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/kraken.com/20c96151-c716-4498-88f5-7567d50ab97e",
-    "postedAt": "2026-11-18T20:46:01.170+00:00",
-    "postedDays": 14,
-    "source": "ashby"
-  },
-  {
-    "id": 1087347078,
-    "company": "Kraken.com",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=coinbase.com",
-    "role": "Sr Staff Product Designer - Krak",
-    "location": "United Kingdom",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/kraken.com/1de8e4bb-224d-43f3-b826-be513d13243c",
-    "postedAt": "2026-11-18T20:45:58.839+00:00",
-    "postedDays": 14,
+    "postedDays": 15,
     "source": "ashby"
   },
   {
@@ -92,7 +176,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4724276005",
     "postedAt": "2026-11-18T19:40:55-05:00",
-    "postedDays": 14,
+    "postedDays": 15,
     "source": "greenhouse"
   },
   {
@@ -104,7 +188,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4718917005",
     "postedAt": "2026-11-18T19:40:55-05:00",
-    "postedDays": 14,
+    "postedDays": 15,
     "source": "greenhouse"
   },
   {
@@ -116,7 +200,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735360005",
     "postedAt": "2026-11-18T19:40:55-05:00",
-    "postedDays": 14,
+    "postedDays": 15,
     "source": "greenhouse"
   },
   {
@@ -128,19 +212,19 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4743989005",
     "postedAt": "2026-11-18T19:40:55-05:00",
-    "postedDays": 14,
+    "postedDays": 15,
     "source": "greenhouse"
   },
   {
-    "id": 570892537,
-    "company": "Zoox",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
-    "role": "Senior Interior Designer, Robot Industrial Design",
-    "location": "Foster City, CA",
+    "id": 1751403270,
+    "company": "Disher",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
+    "role": "Mechanical Designer - Systems",
+    "location": "New Berlin, WI",
     "area": "AI",
-    "url": "https://jobs.lever.co/zoox/a6f42eba-b4cf-4fc3-8c3a-775b5e7173fb",
-    "postedAt": "2026-11-18T19:05:16.781Z",
-    "postedDays": 14,
+    "url": "https://jobs.lever.co/disher/e0ca0ad7-cb7c-443a-a0d5-dbf1c2e28796",
+    "postedAt": "2026-11-18T19:37:10.751Z",
+    "postedDays": 16,
     "source": "lever"
   },
   {
@@ -152,7 +236,31 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/ivo-inc/b6a98ff8-83af-4ea5-82a5-458f7f9e09d9",
     "postedAt": "2026-11-18T01:45:02.541+00:00",
-    "postedDays": 15,
+    "postedDays": 16,
+    "source": "ashby"
+  },
+  {
+    "id": 1147556025,
+    "company": "Kraken.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=coinbase.com",
+    "role": "Sr Staff Product Designer - Krak",
+    "location": "United States",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/kraken.com/20c96151-c716-4498-88f5-7567d50ab97e",
+    "postedAt": "2026-11-18T20:46:01.170+00:00",
+    "postedDays": 16,
+    "source": "ashby"
+  },
+  {
+    "id": 1087347078,
+    "company": "Kraken.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=coinbase.com",
+    "role": "Sr Staff Product Designer - Krak",
+    "location": "United Kingdom",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/kraken.com/1de8e4bb-224d-43f3-b826-be513d13243c",
+    "postedAt": "2026-11-18T20:45:58.839+00:00",
+    "postedDays": 16,
     "source": "ashby"
   },
   {
@@ -164,7 +272,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/livex/ffe2dc21-4691-4a30-ac1f-695089d41f58",
     "postedAt": "2026-11-17T23:25:35.045+00:00",
-    "postedDays": 15,
+    "postedDays": 16,
     "source": "ashby"
   },
   {
@@ -176,8 +284,44 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/Nash/f113934d-7ef9-4013-80df-a21f1fceac20",
     "postedAt": "2026-11-18T08:05:39.057+00:00",
-    "postedDays": 15,
+    "postedDays": 16,
     "source": "ashby"
+  },
+  {
+    "id": 1756384185,
+    "company": "Pebl",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Lead Product Designer, AI",
+    "location": "Toronto, Ontario",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/pebl/8dfa7651-ae5e-4fee-9b80-2617659d12ad",
+    "postedAt": "2026-11-18T16:26:49.891+00:00",
+    "postedDays": 16,
+    "source": "ashby"
+  },
+  {
+    "id": 755375356,
+    "company": "Pebl",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Lead Product Designer, AI",
+    "location": "Palo Alto, CA",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/pebl/d3a352fe-3ad7-4383-b64a-9b487ab7571b",
+    "postedAt": "2026-11-18T16:11:46.893+00:00",
+    "postedDays": 16,
+    "source": "ashby"
+  },
+  {
+    "id": 570892537,
+    "company": "Zoox",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Senior Interior Designer, Robot Industrial Design",
+    "location": "Foster City, CA",
+    "area": "AI",
+    "url": "https://jobs.lever.co/zoox/a6f42eba-b4cf-4fc3-8c3a-775b5e7173fb",
+    "postedAt": "2026-11-18T19:05:16.781Z",
+    "postedDays": 16,
+    "source": "lever"
   },
   {
     "id": 1660641394,
@@ -188,19 +332,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/defcon/jobs/5287684007",
     "postedAt": "2026-11-16T20:13:43-05:00",
-    "postedDays": 16,
-    "source": "greenhouse"
-  },
-  {
-    "id": 983123849,
-    "company": "Figma",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
-    "role": "Product Designer, Growth",
-    "location": "San Francisco, CA • New York, NY • United States",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004",
-    "postedAt": "2026-11-16T15:10:26-05:00",
-    "postedDays": 16,
+    "postedDays": 17,
     "source": "greenhouse"
   },
   {
@@ -212,7 +344,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/microsoftcorporation/jobs/4409180009",
     "postedAt": "2026-11-16T19:31:25-05:00",
-    "postedDays": 16,
+    "postedDays": 17,
     "source": "greenhouse"
   },
   {
@@ -224,7 +356,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/ployai/36ad31d0-3330-459c-9b3c-b2a76d7b6387",
     "postedAt": "2026-11-16T22:55:19.048+00:00",
-    "postedDays": 16,
+    "postedDays": 17,
     "source": "ashby"
   },
   {
@@ -236,7 +368,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/within.ai/af23ea32-fec5-46b3-8d0c-f80ce8005cd2",
     "postedAt": "2026-11-17T16:18:53.597+00:00",
-    "postedDays": 16,
+    "postedDays": 17,
     "source": "ashby"
   },
   {
@@ -248,7 +380,7 @@
     "area": "AI",
     "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
     "postedAt": "2026-11-17T01:59:51.036Z",
-    "postedDays": 16,
+    "postedDays": 17,
     "source": "lever"
   },
   {
@@ -260,8 +392,20 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/airwallex/ec6557d1-5953-49a9-9855-90dec51002fb",
     "postedAt": "2026-11-16T02:39:03.268+00:00",
-    "postedDays": 17,
+    "postedDays": 18,
     "source": "ashby"
+  },
+  {
+    "id": 983123849,
+    "company": "Figma",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "role": "Product Designer, Growth",
+    "location": "San Francisco, CA • New York, NY • United States",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004",
+    "postedAt": "2026-11-16T15:10:26-05:00",
+    "postedDays": 18,
+    "source": "greenhouse"
   },
   {
     "id": 816132856,
@@ -272,31 +416,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/Commure/8134d3bd-9fcc-452a-96ed-4890a2de2e65",
     "postedAt": "2026-11-13T22:35:39.471+00:00",
-    "postedDays": 19,
-    "source": "ashby"
-  },
-  {
-    "id": 1043608637,
-    "company": "Databento",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=temporal.io",
-    "role": "Visual Designer",
-    "location": "Remote / San Francisco / New York / Salt Lake City",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/databento/jobs/8302437",
-    "postedAt": "2026-11-13T15:54:16-05:00",
-    "postedDays": 19,
-    "source": "greenhouse"
-  },
-  {
-    "id": 879435681,
-    "company": "Parspec",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=parspec.com",
-    "role": "Senior Product Designer",
-    "location": "Hybrid - San Mateo, California",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/parspec/182952d5-7219-4077-8ffb-b0ac88f157b2",
-    "postedAt": "2026-11-13T18:34:04.726+00:00",
-    "postedDays": 19,
+    "postedDays": 20,
     "source": "ashby"
   },
   {
@@ -308,7 +428,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/togetherai/jobs/5062829007",
     "postedAt": "2026-11-13T18:08:33-05:00",
-    "postedDays": 19,
+    "postedDays": 20,
     "source": "greenhouse"
   },
   {
@@ -320,7 +440,19 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8203947003",
     "postedAt": "2026-11-13T16:59:34-05:00",
-    "postedDays": 19,
+    "postedDays": 20,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1043608637,
+    "company": "Databento",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=temporal.io",
+    "role": "Visual Designer",
+    "location": "Remote / San Francisco / New York / Salt Lake City",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/databento/jobs/8302437",
+    "postedAt": "2026-11-13T15:54:16-05:00",
+    "postedDays": 21,
     "source": "greenhouse"
   },
   {
@@ -332,19 +464,19 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/faire/jobs/8940599002?gh_jid=8940599002",
     "postedAt": "2026-11-12T19:22:02-05:00",
-    "postedDays": 20,
+    "postedDays": 21,
     "source": "greenhouse"
   },
   {
-    "id": 2111441120,
-    "company": "OpenAI",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
-    "role": "Product Designer, Physical Engineering",
-    "location": "San Francisco",
+    "id": 879435681,
+    "company": "Parspec",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=parspec.com",
+    "role": "Senior Product Designer",
+    "location": "Hybrid - San Mateo, California",
     "area": "AI",
-    "url": "https://jobs.ashbyhq.com/openai/8e754a28-926e-40f9-b33d-6e2b838ef5dd",
-    "postedAt": "2026-11-12T17:44:23.420+00:00",
-    "postedDays": 20,
+    "url": "https://jobs.ashbyhq.com/parspec/182952d5-7219-4077-8ffb-b0ac88f157b2",
+    "postedAt": "2026-11-13T18:34:04.726+00:00",
+    "postedDays": 21,
     "source": "ashby"
   },
   {
@@ -356,7 +488,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/Perplexity/1354f2e8-56c8-4a66-81f8-eb5d5b944506",
     "postedAt": "2026-11-12T23:29:45.831+00:00",
-    "postedDays": 20,
+    "postedDays": 21,
     "source": "ashby"
   },
   {
@@ -368,68 +500,8 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/Perplexity/14a45e74-9cde-4622-8172-1b6968810802",
     "postedAt": "2026-11-12T23:29:47.575+00:00",
-    "postedDays": 20,
+    "postedDays": 21,
     "source": "ashby"
-  },
-  {
-    "id": 1892679436,
-    "company": "Ramp",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=ramp.com",
-    "role": "Senior Design Systems Engineer",
-    "location": "Remote (US)",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/ramp/b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
-    "postedAt": "2026-11-12T20:01:54.072+00:00",
-    "postedDays": 20,
-    "source": "ashby"
-  },
-  {
-    "id": 1769876080,
-    "company": "Robinhood",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
-    "role": "Senior Product Designer, Prediction Markets",
-    "location": "Menlo Park, CA; New York, NY",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896",
-    "postedAt": "2026-11-12T13:01:48-05:00",
-    "postedDays": 20,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1377310987,
-    "company": "Trueanomalyinc",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=trueanomalyinc.com",
-    "role": "Senior Communications Designer",
-    "location": "Denver, CO; Long Beach, CA",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5275588007",
-    "postedAt": "2026-11-12T17:21:07-05:00",
-    "postedDays": 20,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1678562831,
-    "company": "Trueanomalyinc",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=trueanomalyinc.com",
-    "role": "Senior Environmental Graphic Designer",
-    "location": "Denver, CO; Long Beach, CA",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5235277007",
-    "postedAt": "2026-11-12T17:21:07-05:00",
-    "postedDays": 20,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1166648866,
-    "company": "Zoox",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
-    "role": "Service Designer Intern [Summer 2027]",
-    "location": "Foster City, CA",
-    "area": "AI",
-    "url": "https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a",
-    "postedAt": "2026-11-12T18:58:54.443Z",
-    "postedDays": 20,
-    "source": "lever"
   },
   {
     "id": 822896198,
@@ -440,7 +512,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/airwallex/552c4ab2-f483-4ecf-a631-f28880db7df5",
     "postedAt": "2026-11-12T00:11:43.624+00:00",
-    "postedDays": 21,
+    "postedDays": 22,
     "source": "ashby"
   },
   {
@@ -452,20 +524,8 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/coder/70d874fd-974b-4e27-a48c-07862c491a70",
     "postedAt": "2026-11-12T14:00:35.725+00:00",
-    "postedDays": 21,
+    "postedDays": 22,
     "source": "ashby"
-  },
-  {
-    "id": 1170354080,
-    "company": "Constellationsoftwareinc",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=baseten.co",
-    "role": "Brand & Motion Designer",
-    "location": "New York, New York",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/constellationsoftwareinc/jobs/4728772006",
-    "postedAt": "2026-11-11T14:29:41-05:00",
-    "postedDays": 21,
-    "source": "greenhouse"
   },
   {
     "id": 2058076305,
@@ -476,127 +536,67 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/ivo-inc/2cec62b1-a72a-4f70-a0d2-18b3edec3aad",
     "postedAt": "2026-11-11T23:07:03.738+00:00",
-    "postedDays": 21,
+    "postedDays": 22,
     "source": "ashby"
+  },
+  {
+    "id": 1352582222,
+    "company": "Newrelic",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=newrelic.com",
+    "role": "Principal Product Designer",
+    "location": "Barcelona, Spain; Madrid, Spain",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
+    "postedAt": "2026-11-12T10:45:53-05:00",
+    "postedDays": 22,
+    "source": "greenhouse"
+  },
+  {
+    "id": 2111441120,
+    "company": "OpenAI",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
+    "role": "Product Designer, Physical Engineering",
+    "location": "San Francisco",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/openai/8e754a28-926e-40f9-b33d-6e2b838ef5dd",
+    "postedAt": "2026-11-12T17:44:23.420+00:00",
+    "postedDays": 22,
+    "source": "ashby"
+  },
+  {
+    "id": 1892679436,
+    "company": "Ramp",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=ramp.com",
+    "role": "Senior Design Systems Engineer",
+    "location": "Remote (US)",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/ramp/b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
+    "postedAt": "2026-11-12T20:01:54.072+00:00",
+    "postedDays": 22,
+    "source": "ashby"
+  },
+  {
+    "id": 1769876080,
+    "company": "Robinhood",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
+    "role": "Senior Product Designer, Prediction Markets",
+    "location": "Menlo Park, CA; New York, NY",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896",
+    "postedAt": "2026-11-12T13:01:48-05:00",
+    "postedDays": 22,
+    "source": "greenhouse"
   },
   {
     "id": 283833016,
     "company": "Saigroup",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=saigroup.com",
     "role": "Senior UI/UX Designer – Medical Imaging Platform",
     "location": "Bengaluru, Karnataka",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/saigroup/jobs/5460891008",
     "postedAt": "2026-11-12T09:26:32-05:00",
-    "postedDays": 21,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1086448926,
-    "company": "Voodoo",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=asana.com",
-    "role": "海外休闲游戏广告视频设计师 Marketing Artist / Motion Designer (China)",
-    "location": "Beijing",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/voodoo/5bb8149b-7148-4491-abe0-cdec91566cce",
-    "postedAt": "2026-11-12T13:31:55.644+00:00",
-    "postedDays": 21,
-    "source": "ashby"
-  },
-  {
-    "id": 1656555943,
-    "company": "Clara",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=clara.com",
-    "role": "Principal Brand Designer, AI Systems",
-    "location": "Bogota D.C. / DC / Colombia; Buenos Aires / C / Argentina; Mexico City / CDMX / Mexico; Sao Paulo / SP / Brazil",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/clara/jobs/5291689007",
-    "postedAt": "2026-11-11T10:20:32-05:00",
     "postedDays": 22,
     "source": "greenhouse"
-  },
-  {
-    "id": 1759734415,
-    "company": "Cantina",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=cantina.com",
-    "role": "Sr. Product Designer",
-    "location": "Los Angeles",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/cantina/cc3761a5-cc2f-4e04-bc43-c6f5af480ac0",
-    "postedAt": "2026-11-09T19:31:52.190+00:00",
-    "postedDays": 23,
-    "source": "ashby"
-  },
-  {
-    "id": 1286704975,
-    "company": "Credo.ai",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=credoai.com",
-    "role": "Senior Product Designer",
-    "location": "USA Remote (Pacific Time Zone Preferred)",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/credo.ai/32e46154-b911-475c-af05-a2b283beec5e",
-    "postedAt": "2026-11-10T05:40:10.552+00:00",
-    "postedDays": 23,
-    "source": "ashby"
-  },
-  {
-    "id": 365814533,
-    "company": "Faire",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=faire.com",
-    "role": "Staff Product Designer",
-    "location": "New York City, NY; San Francisco, CA",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/faire/jobs/8445628002?gh_jid=8445628002",
-    "postedAt": "2026-11-09T20:04:08-05:00",
-    "postedDays": 23,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1203387297,
-    "company": "Figma",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
-    "role": "Product Designer - Figma Weave (Tel Aviv, Israel)",
-    "location": "Tel Aviv, Israel",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/figma/jobs/6247174004?gh_jid=6247174004",
-    "postedAt": "2026-11-10T04:48:39-05:00",
-    "postedDays": 23,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1061515035,
-    "company": "Nubank",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
-    "role": "Staff Product Designer",
-    "location": "Palo Alto",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/nubank/903bba47-c9c3-4589-a068-0d2d49caabf0",
-    "postedAt": "2026-11-09T20:52:54.424+00:00",
-    "postedDays": 23,
-    "source": "ashby"
-  },
-  {
-    "id": 1283098051,
-    "company": "Nubank",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
-    "role": "Staff Product Designer, Credit Builder",
-    "location": "Miami",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/nubank/e3a354cb-6420-4f94-b531-75ddc2280765",
-    "postedAt": "2026-11-10T00:32:35.993+00:00",
-    "postedDays": 23,
-    "source": "ashby"
-  },
-  {
-    "id": 769732946,
-    "company": "Zoox",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
-    "role": "Senior Exterior Designer, Robot Industrial Design",
-    "location": "Foster City, CA",
-    "area": "AI",
-    "url": "https://jobs.lever.co/zoox/587518db-01e7-4408-8a1f-683846567483",
-    "postedAt": "2026-11-09T20:51:05.774Z",
-    "postedDays": 23,
-    "source": "lever"
   }
 ]
