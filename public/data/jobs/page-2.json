@@ -1,5 +1,197 @@
 [
   {
+    "id": 1944689776,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. Motion Designer",
+    "location": "New York City, NY",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946057002?gh_jid=8946057002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 72969656,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. PCB Designer (Starlink)",
+    "location": "Bastrop, TX",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8662843002?gh_jid=8662843002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 566023021,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. PCB Designer (Starshield)",
+    "location": "Hawthorne, CA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8941867002?gh_jid=8941867002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 788863180,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. PCB Designer (Starship)",
+    "location": "Hawthorne, CA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8726753002?gh_jid=8726753002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1096600496,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
+    "location": "Irvine, CA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8642092002?gh_jid=8642092002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 783977560,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
+    "location": "Palo Alto, CA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8642096002?gh_jid=8642096002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 759908778,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
+    "location": "Redmond, WA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8642095002?gh_jid=8642095002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 267619821,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. RFIC Layout Designer (Starshield Silicon)",
+    "location": "Hawthorne, CA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8633426002?gh_jid=8633426002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 519903669,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. Spaceport Designer, Architect (Starbase Development)",
+    "location": "Starbase, TX",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8973210002?gh_jid=8973210002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 803961835,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. Tooling Designer, Injection Molding",
+    "location": "Bastrop, TX",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8926166002?gh_jid=8926166002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1563168202,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Sr. Tooling Designer, Investment Casting",
+    "location": "Bastrop, TX",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8818102002?gh_jid=8818102002",
+    "postedAt": "2026-12-10T14:50:37-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 812450645,
+    "company": "Topsort",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
+    "role": "Designer, AI & Growth",
+    "location": "San Francisco, California, United States",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/topsort/jobs/5507147008",
+    "postedAt": "2026-12-10T16:09:08-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1260910278,
+    "company": "Topsort",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
+    "role": "Designer, AI & Growth",
+    "location": "Somerville, Massachusetts, United States",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/topsort/jobs/5500277008",
+    "postedAt": "2026-12-10T16:08:32-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1986041080,
+    "company": "Air",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
+    "role": "Senior Product Designer",
+    "location": "Pittsburgh, Pennsylvania, United States",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/air/jobs/4195630009",
+    "postedAt": "2026-12-09T12:58:39-05:00",
+    "postedDays": 2,
+    "source": "greenhouse"
+  },
+  {
+    "id": 659628249,
+    "company": "Air",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
+    "role": "Senior UX Researcher",
+    "location": "Pittsburgh, Pennsylvania, United States",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/air/jobs/4544814009",
+    "postedAt": "2026-12-09T13:27:13-05:00",
+    "postedDays": 2,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1622590441,
+    "company": "Engine",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "role": "Senior Designer, Growth",
+    "location": "Remote - US",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/engine/jobs/8038817003",
+    "postedAt": "2026-12-09T09:43:20-05:00",
+    "postedDays": 2,
+    "source": "greenhouse"
+  },
+  {
     "id": 2038261219,
     "company": "Figma",
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
@@ -8,7 +200,7 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
     "postedAt": "2026-12-09T23:22:51-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -20,7 +212,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457880008",
     "postedAt": "2026-12-09T14:08:16-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -32,7 +224,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457886008",
     "postedAt": "2026-12-09T14:08:16-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -41,10 +233,10 @@
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
     "role": "Senior Product Designer, Banking",
     "location": "Menlo Park, CA; New York, NY",
-    "area": "Fintech",
+    "area": "AI",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531",
     "postedAt": "2026-12-09T03:02:43-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -53,10 +245,10 @@
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
     "role": "Senior Product Designer, Prediction Markets",
     "location": "Menlo Park, CA; New York, NY",
-    "area": "Fintech",
+    "area": "AI",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896",
     "postedAt": "2026-12-09T09:47:06-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -68,7 +260,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
     "postedAt": "2026-12-09T12:25:00-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -80,19 +272,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/brandtechplus/jobs/8440985",
     "postedAt": "2026-12-09T00:28:03-05:00",
-    "postedDays": 2,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1516985762,
-    "company": "Braze",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=braze.com",
-    "role": "Senior Product Designer, Data",
-    "location": "Toronto",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/braze/jobs/8211012",
-    "postedAt": "2026-12-08T14:01:52-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -104,7 +284,19 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8223381",
     "postedAt": "2026-12-08T14:01:52-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1516985762,
+    "company": "Braze",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=braze.com",
+    "role": "Senior Product Designer, Data",
+    "location": "Toronto",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/braze/jobs/8211012",
+    "postedAt": "2026-12-08T14:01:52-05:00",
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -116,7 +308,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155049",
     "postedAt": "2026-12-08T12:42:56-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -128,7 +320,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8371205",
     "postedAt": "2026-12-08T02:49:50-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -140,7 +332,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155046",
     "postedAt": "2026-12-08T02:49:50-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -152,7 +344,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155051",
     "postedAt": "2026-12-08T16:41:14-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -164,7 +356,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8230773",
     "postedAt": "2026-12-08T02:49:50-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -176,7 +368,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155050",
     "postedAt": "2026-12-08T02:49:50-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -188,19 +380,19 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8358145",
     "postedAt": "2026-12-08T03:14:43-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
     "id": 961485784,
     "company": "Echo",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=echo.com",
     "role": "Brand and Visual Designer",
     "location": "San Francisco",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/echo/jobs/4320977009",
     "postedAt": "2026-12-09T00:42:29-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -212,7 +404,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/engine/jobs/8201746003",
     "postedAt": "2026-12-08T08:43:59-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -224,31 +416,31 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/evolutioniq/jobs/6216739004",
     "postedAt": "2026-12-08T15:45:18-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
-    "id": 852249019,
-    "company": "Fronterahealth",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=fronterahealth.com",
-    "role": "Product Designer, UI/UX (Contract)",
-    "location": "Denver, Colorado; San Francisco, California",
+    "id": 553924334,
+    "company": "Flexport",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=flexport.com",
+    "role": "Senior Brand Designer",
+    "location": "San Francisco, California, United States",
     "area": "AI",
-    "url": "https://job-boards.greenhouse.io/fronterahealth/jobs/5295080007",
-    "postedAt": "2026-12-08T17:04:26-05:00",
-    "postedDays": 2,
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8337877",
+    "postedAt": "2026-12-08T22:27:39-05:00",
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
-    "id": 1395968361,
-    "company": "Okx",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=asana.com",
-    "role": "Senior Risk Product Designer, Risk",
-    "location": "Singapore, Singapore",
+    "id": 574696878,
+    "company": "Newtonresearch",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=newtonresearch.com",
+    "role": "Designer-Contract",
+    "location": "New York, New York",
     "area": "AI",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8229095003",
-    "postedAt": "2026-12-08T23:28:45-05:00",
-    "postedDays": 2,
+    "url": "https://job-boards.greenhouse.io/newtonresearch/jobs/5458469008",
+    "postedAt": "2026-12-08T11:53:09-05:00",
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -260,7 +452,19 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8229096003",
     "postedAt": "2026-12-08T23:37:11-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1395968361,
+    "company": "Okx",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=asana.com",
+    "role": "Senior Risk Product Designer, Risk",
+    "location": "Singapore, Singapore",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8229095003",
+    "postedAt": "2026-12-08T23:28:45-05:00",
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -269,10 +473,10 @@
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
     "role": "Principal Creative Director, Design Systems",
     "location": "Menlo Park, CA; New York, NY",
-    "area": "Fintech",
+    "area": "AI",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130",
     "postedAt": "2026-12-08T15:59:48-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -284,7 +488,7 @@
     "area": "AI",
     "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
     "postedAt": "2026-12-08T22:53:45.483Z",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "lever"
   },
   {
@@ -296,307 +500,103 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8215882003",
     "postedAt": "2026-12-07T14:10:20-05:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "greenhouse"
   },
   {
     "id": 670532004,
     "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
     "role": "UI Designer - AI Neobank App",
     "location": "Germany",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/cd6e5e0b-d6c5-45bd-9c5a-1349ec32e0a1",
     "postedAt": "2026-12-07T10:03:38.681+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
     "id": 1181150673,
     "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
     "role": "Mobile UI Designer",
     "location": "Malaysia",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/3be8dc6d-5c1f-419a-9e71-59b48136b381",
     "postedAt": "2026-12-07T10:01:46.470+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
     "id": 763525595,
     "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
     "role": "Lead Brand Designer",
     "location": "Malaysia",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/7bb889c3-1ab8-472d-aec5-30a02e33299b",
     "postedAt": "2026-12-07T09:56:54.641+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
     "id": 594278831,
     "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
     "role": "UI Designer - AI Neobank App",
     "location": "Thailand",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/443d5d12-8e35-4cad-930f-66d1e5198c14",
     "postedAt": "2026-12-07T10:05:32.700+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
     "id": 1139804822,
     "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
     "role": "UI Designer - AI Neobank App",
     "location": "Philippines",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/0e039330-8473-4940-9b83-211cc0153f58",
     "postedAt": "2026-12-07T10:10:50.162+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
     "id": 1101754748,
     "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
     "role": "UI Designer - AI Neobank App",
     "location": "Tokyo, Japan",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/2031cf3c-1431-43a4-9750-7485b86d9f33",
     "postedAt": "2026-12-07T10:10:43.659+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
     "id": 213588140,
     "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
     "role": "UI Designer - AI Neobank App",
     "location": "Taipei, Taiwan",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/3a6ff50c-38df-45dd-9ce6-9f258c28e010",
     "postedAt": "2026-12-07T10:08:23.862+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
     "id": 1010020256,
     "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
     "role": "Senior Brand Designer",
     "location": "Malaysia",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/1810bb90-fe0d-414c-ac13-04dc2e45c6d1",
     "postedAt": "2026-12-07T09:56:49.068+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1840472155,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Malaysia",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/728fa980-15ae-43cd-8cde-751bb6391895",
-    "postedAt": "2026-12-07T10:08:27.626+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1061006444,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "India",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/fa035076-9a56-47e1-bb03-c3d2f5a0c149",
-    "postedAt": "2026-12-07T10:10:32.369+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 154058881,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Vietnam",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/02ae292e-5d6e-4dbc-9e00-766122c59209",
-    "postedAt": "2026-12-07T10:08:09.667+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1515712555,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Hong Kong",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/ad0922ea-152d-4a7a-8249-3284e2f9db64",
-    "postedAt": "2026-12-07T10:10:28.868+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1102861501,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Switzerland",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/0a4811d5-0ac1-4201-b38c-c67b2d0b41c3",
-    "postedAt": "2026-12-07T10:06:44.268+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 711509621,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "China",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/b7d45ff0-c15d-443b-8c5f-d9fe6f2f4067",
-    "postedAt": "2026-12-07T10:08:13.335+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1931692711,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Singapore",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/e70d61ad-cb5d-40e4-87df-448ef144c71b",
-    "postedAt": "2026-12-07T10:10:03.671+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1775482645,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Seoul, Korea",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/af856a91-2c8c-4901-9427-fd9cc54d014e",
-    "postedAt": "2026-12-07T10:02:53.151+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1399169447,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Indonesia",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/73a6caf0-d256-4d4b-899c-fb4e6eaed1af",
-    "postedAt": "2026-12-07T10:10:07.941+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1017405297,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Sydney, Australia",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/45a9a9d3-ae35-493d-a1e0-7984aa21c028",
-    "postedAt": "2026-12-07T10:08:17.073+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 893572202,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "Product Designer (UI/UX)",
-    "location": "Malaysia",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/6446849e-5525-45dc-ba30-a4bd05e6226d",
-    "postedAt": "2026-12-07T10:08:30.940+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 740472140,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "UI Designer - AI Neobank App",
-    "location": "Spain",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/d65ab32d-02e4-4211-bced-1457c3efbe14",
-    "postedAt": "2026-12-07T10:07:04.249+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 269948475,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "Lead Brand Designer",
-    "location": "France",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/9d65dbb5-da25-4f1a-b63d-c07beb8417bc",
-    "postedAt": "2026-12-07T09:56:41.668+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 943563205,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "Product Designer (UI/UX)",
-    "location": "Thailand",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/c9acd1fd-2408-4531-b683-2ba746a152b5",
-    "postedAt": "2026-12-07T10:10:35.929+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 513273090,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "Mobile UI Designer",
-    "location": "Sydney, Australia",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/53403e44-7982-42cb-9b1b-cc81f3665a6e",
-    "postedAt": "2026-12-07T10:01:50.875+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 2135535059,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "Product Designer (UI/UX)",
-    "location": "Sweden",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/5a52ad38-7dd3-474a-b6d4-6fcaf66e63a5",
-    "postedAt": "2026-12-07T10:03:26.380+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 2133740958,
-    "company": "Bjakcareer",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "Product Designer (UI/UX)",
-    "location": "Spain",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/c0d132e6-3787-4a04-98c3-16bdbdc2f1ce",
-    "postedAt": "2026-12-07T10:03:21.761+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   }
 ]
