@@ -8,7 +8,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/coder/90172691-3dea-41f4-9427-e44b0994cbc6",
     "postedAt": "2026-12-10T16:38:09.811+00:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "ashby"
   },
   {
@@ -20,7 +20,7 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/descript/jobs/8003605003?gh_jid=8003605003",
     "postedAt": "2026-12-10T12:05:10-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -32,7 +32,7 @@
     "area": "AI",
     "url": "https://jobs.lever.co/fieldnation/665de52f-afa2-45ce-b355-df7d6ddbf68a",
     "postedAt": "2026-12-10T13:42:26.519Z",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "lever"
   },
   {
@@ -44,7 +44,7 @@
     "area": "AI",
     "url": "https://jobs.lever.co/fieldnation/1492af1c-279c-46e1-8e66-e49e7ed2dafb",
     "postedAt": "2026-12-10T13:25:59.471Z",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "lever"
   },
   {
@@ -53,10 +53,10 @@
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
     "role": "Manager, Designer Advocates - Figma Weave (New York, United States)",
     "location": "New York, NY",
-    "area": "AI",
+    "area": "Design Tools",
     "url": "https://boards.greenhouse.io/figma/jobs/6266096004?gh_jid=6266096004",
     "postedAt": "2026-12-10T19:20:10-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -65,10 +65,10 @@
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
     "role": "Product Designer, FigJam",
     "location": "San Francisco, CA • New York, NY • United States",
-    "area": "AI",
+    "area": "Design Tools",
     "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004",
     "postedAt": "2026-12-10T15:38:59-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -80,7 +80,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/gusto/jobs/6625049",
     "postedAt": "2026-12-10T12:45:18-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -92,7 +92,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/gusto/jobs/8281363",
     "postedAt": "2026-12-10T12:45:18-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -104,7 +104,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/internalrehirejobboard/jobs/6286024004",
     "postedAt": "2026-12-10T10:51:08-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -116,31 +116,43 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8231803003",
     "postedAt": "2026-12-10T17:30:16-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1815702618,
+    "company": "Saigroup",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=saigroup.com",
+    "role": "Senior UI/UX Designer – Medical Imaging Platform (On Contract)",
+    "location": "Bengaluru, Karnataka",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/saigroup/jobs/5460891008",
+    "postedAt": "2026-12-10T05:40:49-05:00",
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
     "id": 1260910278,
     "company": "Topsort",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=faire.com",
     "role": "Designer, AI & Growth",
     "location": "Somerville, Massachusetts, United States",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/topsort/jobs/5500277008",
     "postedAt": "2026-12-10T16:08:32-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
     "id": 812450645,
     "company": "Topsort",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=faire.com",
     "role": "Designer, AI & Growth",
     "location": "San Francisco, California, United States",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/topsort/jobs/5507147008",
     "postedAt": "2026-12-10T16:09:08-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -152,19 +164,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/wabi/b740edce-ee91-4166-bb40-4fc3038151a4",
     "postedAt": "2026-12-10T22:00:52.886+00:00",
-    "postedDays": 2,
-    "source": "ashby"
-  },
-  {
-    "id": 1250344604,
-    "company": "Wealthsimple",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=wealthsimple.com",
-    "role": "Graphic & Motion Designer, Growth",
-    "location": "Remote (Canada)",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/wealthsimple/d7faccd9-76a6-4b22-85c0-bb5d522fd7f2",
-    "postedAt": "2026-12-10T20:51:03.866+00:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "ashby"
   },
   {
@@ -176,7 +176,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/air/jobs/4195630009",
     "postedAt": "2026-12-09T12:58:39-05:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "greenhouse"
   },
   {
@@ -188,115 +188,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/air/jobs/4544814009",
     "postedAt": "2026-12-09T13:27:13-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 961485784,
-    "company": "Echo",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=echo.com",
-    "role": "Brand and Visual Designer",
-    "location": "San Francisco",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/echo/jobs/4320977009",
-    "postedAt": "2026-12-09T00:42:29-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1622590441,
-    "company": "Engine",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
-    "role": "Senior Designer, Growth",
-    "location": "Remote - US",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/engine/jobs/8038817003",
-    "postedAt": "2026-12-09T09:43:20-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 2038261219,
-    "company": "Figma",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
-    "role": "Director, Product Management - Design Systems",
-    "location": "San Francisco, CA • New York, NY • United States",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
-    "postedAt": "2026-12-09T23:22:51-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 2051495127,
-    "company": "Greenlight",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=greenlight.com",
-    "role": "Senior Product Designer",
-    "location": "Atlanta (Remote Friendly)",
-    "area": "AI",
-    "url": "https://jobs.lever.co/greenlight/b31e547b-1ed5-4290-b137-c56a4773096f",
-    "postedAt": "2026-12-09T22:55:46.151Z",
-    "postedDays": 3,
-    "source": "lever"
-  },
-  {
-    "id": 823077275,
-    "company": "Pumpcareers",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=pumpcareers.com",
-    "role": "Brand Designer",
-    "location": "San Francisco, CA",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457880008",
-    "postedAt": "2026-12-09T14:08:16-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 761625025,
-    "company": "Pumpcareers",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=pumpcareers.com",
-    "role": "Head Product Designer",
-    "location": "San Francisco, CA",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457886008",
-    "postedAt": "2026-12-09T14:08:16-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1909567292,
-    "company": "Robinhood",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
-    "role": "Senior Product Designer, Banking",
-    "location": "Menlo Park, CA; New York, NY",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531",
-    "postedAt": "2026-12-09T03:02:43-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1769876080,
-    "company": "Robinhood",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
-    "role": "Senior Product Designer, Prediction Markets",
-    "location": "Menlo Park, CA; New York, NY",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896",
-    "postedAt": "2026-12-09T09:47:06-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1425614095,
-    "company": "Vercel",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=vercel.com",
-    "role": "Senior Brand Designer",
-    "location": "Hybrid - San Francisco, New York City",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
-    "postedAt": "2026-12-09T12:25:00-05:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "greenhouse"
   },
   {
@@ -312,6 +204,114 @@
     "source": "greenhouse"
   },
   {
+    "id": 961485784,
+    "company": "Echo",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
+    "role": "Brand and Visual Designer",
+    "location": "San Francisco",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/echo/jobs/4320977009",
+    "postedAt": "2026-12-09T00:42:29-05:00",
+    "postedDays": 4,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1622590441,
+    "company": "Engine",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "role": "Senior Designer, Growth",
+    "location": "Remote - US",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/engine/jobs/8038817003",
+    "postedAt": "2026-12-09T09:43:20-05:00",
+    "postedDays": 4,
+    "source": "greenhouse"
+  },
+  {
+    "id": 2038261219,
+    "company": "Figma",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "role": "Director, Product Management - Design Systems",
+    "location": "San Francisco, CA • New York, NY • United States",
+    "area": "Design Tools",
+    "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
+    "postedAt": "2026-12-09T23:22:51-05:00",
+    "postedDays": 4,
+    "source": "greenhouse"
+  },
+  {
+    "id": 2051495127,
+    "company": "Greenlight",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=greenlight.com",
+    "role": "Senior Product Designer",
+    "location": "Atlanta (Remote Friendly)",
+    "area": "AI",
+    "url": "https://jobs.lever.co/greenlight/b31e547b-1ed5-4290-b137-c56a4773096f",
+    "postedAt": "2026-12-09T22:55:46.151Z",
+    "postedDays": 4,
+    "source": "lever"
+  },
+  {
+    "id": 823077275,
+    "company": "Pumpcareers",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=pumpcareers.com",
+    "role": "Brand Designer",
+    "location": "San Francisco, CA",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457880008",
+    "postedAt": "2026-12-09T14:08:16-05:00",
+    "postedDays": 4,
+    "source": "greenhouse"
+  },
+  {
+    "id": 761625025,
+    "company": "Pumpcareers",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=pumpcareers.com",
+    "role": "Head Product Designer",
+    "location": "San Francisco, CA",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457886008",
+    "postedAt": "2026-12-09T14:08:16-05:00",
+    "postedDays": 4,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1909567292,
+    "company": "Robinhood",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
+    "role": "Senior Product Designer, Banking",
+    "location": "Menlo Park, CA; New York, NY",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531",
+    "postedAt": "2026-12-09T03:02:43-05:00",
+    "postedDays": 4,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1769876080,
+    "company": "Robinhood",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
+    "role": "Senior Product Designer, Prediction Markets",
+    "location": "Menlo Park, CA; New York, NY",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896",
+    "postedAt": "2026-12-09T09:47:06-05:00",
+    "postedDays": 4,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1425614095,
+    "company": "Vercel",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=vercel.com",
+    "role": "Senior Brand Designer",
+    "location": "Hybrid - San Francisco, New York City",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
+    "postedAt": "2026-12-09T12:25:00-05:00",
+    "postedDays": 4,
+    "source": "greenhouse"
+  },
+  {
     "id": 1533209288,
     "company": "Braze",
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=braze.com",
@@ -320,7 +320,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8223381",
     "postedAt": "2026-12-08T14:01:52-05:00",
-    "postedDays": 4,
+    "postedDays": 5,
     "source": "greenhouse"
   },
   {
@@ -332,7 +332,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8211012",
     "postedAt": "2026-12-08T14:01:52-05:00",
-    "postedDays": 4,
+    "postedDays": 5,
     "source": "greenhouse"
   },
   {
@@ -344,19 +344,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/engine/jobs/8201746003",
     "postedAt": "2026-12-08T08:43:59-05:00",
-    "postedDays": 4,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1765491649,
-    "company": "Evolutioniq",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=datadoghq.com",
-    "role": "Staff Product Designer (Agentic Platform)",
-    "location": "New York, NY",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/evolutioniq/jobs/6216739004",
-    "postedAt": "2026-12-08T15:45:18-05:00",
-    "postedDays": 4,
+    "postedDays": 5,
     "source": "greenhouse"
   },
   {
@@ -368,7 +356,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8337877",
     "postedAt": "2026-12-08T22:27:39-05:00",
-    "postedDays": 4,
+    "postedDays": 5,
     "source": "greenhouse"
   },
   {
@@ -380,7 +368,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8229096003",
     "postedAt": "2026-12-08T23:37:11-05:00",
-    "postedDays": 4,
+    "postedDays": 5,
     "source": "greenhouse"
   },
   {
@@ -392,7 +380,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8229095003",
     "postedAt": "2026-12-08T23:28:45-05:00",
-    "postedDays": 4,
+    "postedDays": 5,
     "source": "greenhouse"
   },
   {
@@ -404,7 +392,7 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130",
     "postedAt": "2026-12-08T15:59:48-05:00",
-    "postedDays": 4,
+    "postedDays": 5,
     "source": "greenhouse"
   },
   {
@@ -416,7 +404,7 @@
     "area": "AI",
     "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
     "postedAt": "2026-12-08T22:53:45.483Z",
-    "postedDays": 4,
+    "postedDays": 5,
     "source": "lever"
   },
   {
@@ -428,7 +416,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8215882003",
     "postedAt": "2026-12-07T14:10:20-05:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "greenhouse"
   },
   {
@@ -440,7 +428,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/cd6e5e0b-d6c5-45bd-9c5a-1349ec32e0a1",
     "postedAt": "2026-12-07T10:03:38.681+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -452,7 +440,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/3be8dc6d-5c1f-419a-9e71-59b48136b381",
     "postedAt": "2026-12-07T10:01:46.470+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -464,7 +452,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/7bb889c3-1ab8-472d-aec5-30a02e33299b",
     "postedAt": "2026-12-07T09:56:54.641+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -476,7 +464,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/443d5d12-8e35-4cad-930f-66d1e5198c14",
     "postedAt": "2026-12-07T10:05:32.700+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -488,7 +476,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/0e039330-8473-4940-9b83-211cc0153f58",
     "postedAt": "2026-12-07T10:10:50.162+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -500,7 +488,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/2031cf3c-1431-43a4-9750-7485b86d9f33",
     "postedAt": "2026-12-07T10:10:43.659+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -512,7 +500,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/3a6ff50c-38df-45dd-9ce6-9f258c28e010",
     "postedAt": "2026-12-07T10:08:23.862+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -524,7 +512,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/1810bb90-fe0d-414c-ac13-04dc2e45c6d1",
     "postedAt": "2026-12-07T09:56:49.068+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -536,7 +524,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/728fa980-15ae-43cd-8cde-751bb6391895",
     "postedAt": "2026-12-07T10:08:27.626+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -548,7 +536,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/fa035076-9a56-47e1-bb03-c3d2f5a0c149",
     "postedAt": "2026-12-07T10:10:32.369+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -560,7 +548,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/02ae292e-5d6e-4dbc-9e00-766122c59209",
     "postedAt": "2026-12-07T10:08:09.667+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -572,7 +560,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/ad0922ea-152d-4a7a-8249-3284e2f9db64",
     "postedAt": "2026-12-07T10:10:28.868+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -584,7 +572,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/0a4811d5-0ac1-4201-b38c-c67b2d0b41c3",
     "postedAt": "2026-12-07T10:06:44.268+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
     "source": "ashby"
   },
   {
@@ -596,7 +584,19 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/bjakcareer/b7d45ff0-c15d-443b-8c5f-d9fe6f2f4067",
     "postedAt": "2026-12-07T10:08:13.335+00:00",
-    "postedDays": 5,
+    "postedDays": 6,
+    "source": "ashby"
+  },
+  {
+    "id": 1931692711,
+    "company": "Bjakcareer",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=bjakcareer.com",
+    "role": "UI Designer - AI Neobank App",
+    "location": "Singapore",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/bjakcareer/e70d61ad-cb5d-40e4-87df-448ef144c71b",
+    "postedAt": "2026-12-07T10:10:03.671+00:00",
+    "postedDays": 6,
     "source": "ashby"
   }
 ]
