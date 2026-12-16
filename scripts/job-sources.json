@@ -28,6 +28,13 @@
     "area": "AI"
   },
   {
+    "company": "Air",
+    "domain": "duolingo.com",
+    "ats": "greenhouse",
+    "board": "air",
+    "area": "AI"
+  },
+  {
     "company": "Aircallioinc",
     "domain": "aircallioinc.com",
     "ats": "greenhouse",
@@ -36,7 +43,7 @@
   },
   {
     "company": "Airwallex",
-    "domain": "lambdalabs.com",
+    "domain": "elastic.co",
     "ats": "ashby",
     "board": "airwallex",
     "area": "AI"
@@ -148,7 +155,7 @@
   },
   {
     "company": "Confido",
-    "domain": "stripe.com",
+    "domain": "ramp.com",
     "ats": "ashby",
     "board": "confido",
     "area": "AI"
@@ -329,6 +336,13 @@
     "area": "AI"
   },
   {
+    "company": "Generalassembly",
+    "domain": "databricks.com",
+    "ats": "greenhouse",
+    "board": "generalassembly",
+    "area": "AI"
+  },
+  {
     "company": "Geniusai",
     "domain": "ramp.com",
     "ats": "ashby",
@@ -340,13 +354,6 @@
     "domain": "getwhys.com",
     "ats": "greenhouse",
     "board": "getwhys",
-    "area": "AI"
-  },
-  {
-    "company": "Glance",
-    "domain": "glance.com",
-    "ats": "greenhouse",
-    "board": "glance",
     "area": "AI"
   },
   {
@@ -397,13 +404,6 @@
     "ats": "ashby",
     "board": "harvey",
     "area": "Legal AI"
-  },
-  {
-    "company": "Highbeam",
-    "domain": "braze.com",
-    "ats": "ashby",
-    "board": "highbeam",
-    "area": "AI"
   },
   {
     "company": "Hpiq",
@@ -462,13 +462,6 @@
     "area": "AI"
   },
   {
-    "company": "Labhouse",
-    "domain": "ramp.com",
-    "ats": "ashby",
-    "board": "labhouse",
-    "area": "AI"
-  },
-  {
     "company": "Lambda",
     "domain": "lambdalabs.com",
     "ats": "ashby",
@@ -498,7 +491,7 @@
   },
   {
     "company": "Litify",
-    "domain": "twilio.com",
+    "domain": "squarespace.com",
     "ats": "greenhouse",
     "board": "litify",
     "area": "AI"
@@ -540,7 +533,7 @@
   },
   {
     "company": "Mixpanel",
-    "domain": "mixpanel.com",
+    "domain": "anthropic.com",
     "ats": "greenhouse",
     "board": "mixpanel",
     "area": "AI"
@@ -560,15 +553,8 @@
     "area": "AI"
   },
   {
-    "company": "Nasdaq",
-    "domain": "braze.com",
-    "ats": "greenhouse",
-    "board": "nasdaq",
-    "area": "AI"
-  },
-  {
     "company": "Nash",
-    "domain": "coinbase.com",
+    "domain": "nash.com",
     "ats": "ashby",
     "board": "Nash",
     "area": "AI"
@@ -578,13 +564,6 @@
     "domain": "netic.ai",
     "ats": "ashby",
     "board": "netic",
-    "area": "AI"
-  },
-  {
-    "company": "Newsbreak",
-    "domain": "openai.com",
-    "ats": "greenhouse",
-    "board": "newsbreak",
     "area": "AI"
   },
   {
@@ -641,6 +620,13 @@
     "domain": "figma.com",
     "ats": "greenhouse",
     "board": "okx",
+    "area": "AI"
+  },
+  {
+    "company": "Ole Management",
+    "domain": "olemanagement.com",
+    "ats": "lever",
+    "board": "ole-management",
     "area": "AI"
   },
   {
@@ -739,13 +725,6 @@
     "domain": "usepylon.com",
     "ats": "ashby",
     "board": "pylon",
-    "area": "AI"
-  },
-  {
-    "company": "Qualysoft",
-    "domain": "stripe.com",
-    "ats": "lever",
-    "board": "qualysoft",
     "area": "AI"
   },
   {
@@ -861,13 +840,6 @@
     "area": "AI"
   },
   {
-    "company": "Socure",
-    "domain": "socure.com",
-    "ats": "ashby",
-    "board": "socure",
-    "area": "AI"
-  },
-  {
     "company": "Source.ai",
     "domain": "pika.art",
     "ats": "lever",
@@ -876,7 +848,7 @@
   },
   {
     "company": "Spacex",
-    "domain": "anthropic.com",
+    "domain": "harvey.ai",
     "ats": "greenhouse",
     "board": "spacex",
     "area": "AI"
@@ -903,13 +875,6 @@
     "area": "AI"
   },
   {
-    "company": "Temporal",
-    "domain": "temporal.io",
-    "ats": "ashby",
-    "board": "temporal",
-    "area": "AI"
-  },
-  {
     "company": "Termgrid",
     "domain": "termgrid.com",
     "ats": "lever",
@@ -932,7 +897,7 @@
   },
   {
     "company": "Topsort",
-    "domain": "faire.com",
+    "domain": "openai.com",
     "ats": "greenhouse",
     "board": "topsort",
     "area": "AI"
@@ -949,13 +914,6 @@
     "domain": "nubank.com.br",
     "ats": "lever",
     "board": "ttecdigital",
-    "area": "AI"
-  },
-  {
-    "company": "Twilio",
-    "domain": "twilio.com",
-    "ats": "greenhouse",
-    "board": "twilio",
     "area": "AI"
   },
   {
@@ -1078,17 +1036,24 @@
     "area": "AI"
   },
   {
-    "company": "Xpansiv%20",
-    "domain": "affirm.com",
-    "ats": "lever",
-    "board": "Xpansiv%20",
+    "company": "Xairatherapeutics",
+    "domain": "figma.com",
+    "ats": "greenhouse",
+    "board": "xairatherapeutics",
     "area": "AI"
   },
   {
     "company": "Yaklabs",
-    "domain": "brex.com",
+    "domain": "openai.com",
     "ats": "ashby",
     "board": "yaklabs",
+    "area": "AI"
+  },
+  {
+    "company": "Zania",
+    "domain": "coinbase.com",
+    "ats": "ashby",
+    "board": "Zania",
     "area": "AI"
   },
   {

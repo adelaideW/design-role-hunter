@@ -1,17 +1,5 @@
 [
   {
-    "id": 1598670877,
-    "company": "Doji",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=doji.art",
-    "role": "Designer",
-    "location": "New York City",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/doji/8ae9d3c6-a136-4f08-be9a-bb22feef8c70",
-    "postedAt": "2026-08-21T00:06:13.535+00:00",
-    "postedDays": 117,
-    "source": "ashby"
-  },
-  {
     "id": 1096593432,
     "company": "Gumloop",
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=gumloop.com",
@@ -20,20 +8,8 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/Gumloop/d7628845-fe92-458c-9587-5d5c68afc4fd",
     "postedAt": "2026-08-18T21:21:15.476+00:00",
-    "postedDays": 119,
+    "postedDays": 120,
     "source": "ashby"
-  },
-  {
-    "id": 1652929148,
-    "company": "Getwhys",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=getwhys.com",
-    "role": "Lead Product Designer",
-    "location": "Portland, OR | Bozeman, MT | Boise, ID  | NYC, NY",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/getwhys/jobs/4356081009",
-    "postedAt": "2026-08-14T12:55:01-04:00",
-    "postedDays": 123,
-    "source": "greenhouse"
   },
   {
     "id": 1621628732,
@@ -48,6 +24,18 @@
     "source": "ashby"
   },
   {
+    "id": 1652929148,
+    "company": "Getwhys",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=getwhys.com",
+    "role": "Lead Product Designer",
+    "location": "Portland, OR | Bozeman, MT | Boise, ID  | NYC, NY",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/getwhys/jobs/4356081009",
+    "postedAt": "2026-08-14T12:55:01-04:00",
+    "postedDays": 124,
+    "source": "greenhouse"
+  },
+  {
     "id": 1522079765,
     "company": "Translucent",
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=translucent.com",
@@ -56,7 +44,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/translucent/jobs/4331320009",
     "postedAt": "2026-08-13T15:18:49-04:00",
-    "postedDays": 124,
+    "postedDays": 125,
     "source": "greenhouse"
   },
   {
@@ -68,7 +56,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/translucent/jobs/4331322009",
     "postedAt": "2026-08-13T15:19:29-04:00",
-    "postedDays": 124,
+    "postedDays": 125,
     "source": "greenhouse"
   },
   {
@@ -104,7 +92,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/linear/5b9997fd-7507-4437-8fd7-14178c99ab5d",
     "postedAt": "2026-08-06T19:59:06.175+00:00",
-    "postedDays": 131,
+    "postedDays": 132,
     "source": "ashby"
   },
   {
@@ -116,7 +104,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/linear/b32de590-06ce-47d4-8994-66b936df908d",
     "postedAt": "2026-08-06T19:59:03.067+00:00",
-    "postedDays": 131,
+    "postedDays": 132,
     "source": "ashby"
   },
   {
@@ -128,7 +116,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/lovable/51885ae5-4f4c-46c4-abd3-d7aad1c8d9c0",
     "postedAt": "2026-08-06T09:29:34.131+00:00",
-    "postedDays": 131,
+    "postedDays": 132,
     "source": "ashby"
   },
   {
@@ -140,7 +128,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/lovable/df79d83b-e366-4998-afdd-694d06183d75",
     "postedAt": "2026-08-06T09:10:40.707+00:00",
-    "postedDays": 131,
+    "postedDays": 132,
     "source": "ashby"
   },
   {
@@ -149,10 +137,10 @@
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
     "role": "Product Designer, Payments",
     "location": "San Francisco",
-    "area": "AI Research",
+    "area": "AI",
     "url": "https://jobs.ashbyhq.com/openai/3813977e-5940-456d-bf5a-16efcdc3a6dc",
     "postedAt": "2026-08-06T17:31:18.776+00:00",
-    "postedDays": 131,
+    "postedDays": 132,
     "source": "ashby"
   },
   {
@@ -164,7 +152,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/anyone-ai/78ebb9c6-3c58-4a6e-877a-92108d3dffe8",
     "postedAt": "2026-08-05T18:48:52.727+00:00",
-    "postedDays": 132,
+    "postedDays": 133,
     "source": "ashby"
   },
   {
@@ -176,7 +164,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/linear/eac7f181-d658-4943-9430-51bae2bcd110",
     "postedAt": "2026-08-03T19:57:33.020+00:00",
-    "postedDays": 134,
+    "postedDays": 135,
     "source": "ashby"
   },
   {
@@ -188,7 +176,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/runway-ml/28e151ac-cb29-4695-9041-a9e352624111",
     "postedAt": "2026-08-03T15:50:16.924+00:00",
-    "postedDays": 134,
+    "postedDays": 135,
     "source": "ashby"
   },
   {
@@ -200,20 +188,8 @@
     "area": "AI",
     "url": "https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a",
     "postedAt": "2026-07-31T21:35:37.281Z",
-    "postedDays": 137,
+    "postedDays": 138,
     "source": "lever"
-  },
-  {
-    "id": 1585866317,
-    "company": "Antimetal",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
-    "role": "Product Designer",
-    "location": "HQ - NYC",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/antimetal/478731bd-aefa-4b6a-a0f3-4af797f80d94",
-    "postedAt": "2026-07-28T21:51:54.357+00:00",
-    "postedDays": 140,
-    "source": "ashby"
   },
   {
     "id": 1099157836,
@@ -228,15 +204,15 @@
     "source": "ashby"
   },
   {
-    "id": 1244558702,
-    "company": "Decagon",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
-    "role": "Conversation Designer",
-    "location": "San Francisco",
+    "id": 1585866317,
+    "company": "Antimetal",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "role": "Product Designer",
+    "location": "HQ - NYC",
     "area": "AI",
-    "url": "https://jobs.ashbyhq.com/decagon/ad6db669-0ff9-41c6-b86b-8e567ad7fbbd",
-    "postedAt": "2026-07-22T18:54:26.948+00:00",
-    "postedDays": 146,
+    "url": "https://jobs.ashbyhq.com/antimetal/478731bd-aefa-4b6a-a0f3-4af797f80d94",
+    "postedAt": "2026-07-28T21:51:54.357+00:00",
+    "postedDays": 141,
     "source": "ashby"
   },
   {
@@ -249,6 +225,18 @@
     "url": "https://jobs.ashbyhq.com/langchain/28aba38e-de19-4ae5-9316-08575a11ae4d",
     "postedAt": "2026-07-23T04:09:14.348+00:00",
     "postedDays": 146,
+    "source": "ashby"
+  },
+  {
+    "id": 1244558702,
+    "company": "Decagon",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
+    "role": "Conversation Designer",
+    "location": "San Francisco",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/decagon/ad6db669-0ff9-41c6-b86b-8e567ad7fbbd",
+    "postedAt": "2026-07-22T18:54:26.948+00:00",
+    "postedDays": 147,
     "source": "ashby"
   },
   {
@@ -284,7 +272,7 @@
     "area": "AI",
     "url": "https://jobs.lever.co/ttecdigital/3e688a6f-d732-4b41-be92-2e1399f21e84",
     "postedAt": "2026-07-17T18:23:20.677Z",
-    "postedDays": 151,
+    "postedDays": 152,
     "source": "lever"
   },
   {
@@ -296,7 +284,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/render/b847e042-6be5-4f8b-b36e-fe6a462cbb63",
     "postedAt": "2026-07-13T21:14:17.595+00:00",
-    "postedDays": 155,
+    "postedDays": 156,
     "source": "ashby"
   },
   {
@@ -332,7 +320,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/noise-labs/cf251165-a1a3-4386-930b-ce5879a073bd",
     "postedAt": "2026-07-02T20:54:07.646+00:00",
-    "postedDays": 166,
+    "postedDays": 167,
     "source": "ashby"
   },
   {
@@ -380,7 +368,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/harvey/7325a214-908d-48a4-bbc2-f5c3a6c9ed00",
     "postedAt": "2026-05-12T18:15:49.040+00:00",
-    "postedDays": 217,
+    "postedDays": 218,
     "source": "ashby"
   },
   {
@@ -398,7 +386,7 @@
   {
     "id": 840324245,
     "company": "Airwallex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=lambdalabs.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=elastic.co",
     "role": "Product Design Lead, Payments",
     "location": "UK - London",
     "area": "AI",
@@ -416,7 +404,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/factory/7a1dde6b-0d7c-45c8-a374-66e9f8aa0d1a",
     "postedAt": "2026-04-28T20:54:00.510+00:00",
-    "postedDays": 231,
+    "postedDays": 232,
     "source": "ashby"
   },
   {
@@ -428,7 +416,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/linear/a264869e-f058-487c-ab7f-9b77dffa427c",
     "postedAt": "2026-04-23T21:39:39.618+00:00",
-    "postedDays": 236,
+    "postedDays": 237,
     "source": "ashby"
   },
   {
@@ -440,7 +428,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/claylabs/a284a622-0736-4558-be7a-76434f0dd147",
     "postedAt": "2026-04-22T21:21:09.451+00:00",
-    "postedDays": 237,
+    "postedDays": 238,
     "source": "ashby"
   },
   {
@@ -452,25 +440,25 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/lovable/5635b88f-a361-4f5f-8209-ca343a003947",
     "postedAt": "2026-04-15T09:33:02.896+00:00",
-    "postedDays": 244,
+    "postedDays": 245,
     "source": "ashby"
   },
   {
     "id": 684637478,
     "company": "Confido",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=stripe.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=ramp.com",
     "role": "Senior Product Designer",
     "location": "NYC Office",
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/confido/090f3529-2954-41db-a2b4-254aa4e23ad3",
     "postedAt": "2026-04-07T20:39:56.905+00:00",
-    "postedDays": 252,
+    "postedDays": 253,
     "source": "ashby"
   },
   {
     "id": 1983393205,
     "company": "Airwallex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=lambdalabs.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=elastic.co",
     "role": "Staff Product Designer",
     "location": "SG - Singapore",
     "area": "AI",
@@ -482,7 +470,7 @@
   {
     "id": 590878142,
     "company": "Airwallex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=lambdalabs.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=elastic.co",
     "role": "Staff Product Designer",
     "location": "AU - Melbourne",
     "area": "AI",
@@ -512,7 +500,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/harvey/aede4098-91f4-44f5-9d53-27c15cb2bae7",
     "postedAt": "2026-02-12T14:51:35.093+00:00",
-    "postedDays": 306,
+    "postedDays": 307,
     "source": "ashby"
   },
   {
@@ -524,7 +512,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/harvey/9814b9ca-5917-43f8-8f76-6df7aa7e2be3",
     "postedAt": "2026-02-12T14:49:37.515+00:00",
-    "postedDays": 306,
+    "postedDays": 307,
     "source": "ashby"
   },
   {
@@ -536,7 +524,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/ramp/eca54d0e-232a-4c3e-bfcc-d6c6add393f5",
     "postedAt": "2026-02-09T20:22:43.425+00:00",
-    "postedDays": 309,
+    "postedDays": 310,
     "source": "ashby"
   },
   {
@@ -548,20 +536,8 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/harvey/d527a336-24e3-46ef-8d05-1da557c7bff4",
     "postedAt": "2025-12-22T20:07:43.460+00:00",
-    "postedDays": 358,
+    "postedDays": 359,
     "source": "ashby"
-  },
-  {
-    "id": 1772380302,
-    "company": "Qualysoft",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=stripe.com",
-    "role": "Frontend Developer (Angular, UI/UX Designer & Developer)",
-    "location": "Wien",
-    "area": "AI",
-    "url": "https://jobs.lever.co/qualysoft/71047c9f-5621-4f9c-9f67-f1ae1ecd63cb",
-    "postedAt": "2025-09-18T09:35:21.444Z",
-    "postedDays": 453,
-    "source": "lever"
   },
   {
     "id": 1902979366,
@@ -588,15 +564,39 @@
     "source": "ashby"
   },
   {
-    "id": 1036431984,
-    "company": "Qualysoft",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=stripe.com",
-    "role": "Solution Architect/ Solution Designer",
-    "location": "Wien",
+    "id": 1949454172,
+    "company": "Palantir",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=palantir.com",
+    "role": "Product Designer, Internship - US Government",
+    "location": "New York, NY",
     "area": "AI",
-    "url": "https://jobs.lever.co/qualysoft/15616ed5-b1e0-4092-bc42-09e96c34e797",
-    "postedAt": "2025-08-20T07:35:44.049Z",
-    "postedDays": 482,
+    "url": "https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d",
+    "postedAt": "2025-08-12T18:31:27.150Z",
+    "postedDays": 491,
+    "source": "lever"
+  },
+  {
+    "id": 401729011,
+    "company": "Palantir",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=palantir.com",
+    "role": "Product Designer, New Grad",
+    "location": "London, United Kingdom",
+    "area": "AI",
+    "url": "https://jobs.lever.co/palantir/76161763-bafa-4ebb-a2ce-2a25e315b7d7",
+    "postedAt": "2025-08-12T16:38:56.637Z",
+    "postedDays": 491,
+    "source": "lever"
+  },
+  {
+    "id": 671861269,
+    "company": "Palantir",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=palantir.com",
+    "role": "Product Designer - US Government",
+    "location": "New York, NY",
+    "area": "AI",
+    "url": "https://jobs.lever.co/palantir/c2d11af1-5b84-4be0-92ac-36113fb8f2b5",
+    "postedAt": "2025-04-03T18:13:34.536Z",
+    "postedDays": 622,
     "source": "lever"
   }
 ]

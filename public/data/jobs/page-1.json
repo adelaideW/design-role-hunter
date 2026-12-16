@@ -1,15 +1,15 @@
 [
   {
-    "id": 553032863,
-    "company": "Geniusai",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=ramp.com",
-    "role": "Lead Designer, Growth Marketing",
-    "location": "NYC",
+    "id": 1900665656,
+    "company": "Anthropic",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "role": "Global Head of Design, Engineering, and Construction",
+    "location": "Remote-Friendly (Travel Required), United States",
     "area": "AI",
-    "url": "https://jobs.ashbyhq.com/geniusai/06052494-fd01-4d4a-b44a-1b1bac5f6db3",
-    "postedAt": "2026-12-15T20:15:21.195+00:00",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008",
+    "postedAt": "2026-12-16T14:37:20-05:00",
     "postedDays": 0,
-    "source": "ashby"
+    "source": "greenhouse"
   },
   {
     "id": 1729878031,
@@ -48,52 +48,88 @@
     "source": "ashby"
   },
   {
-    "id": 823077275,
-    "company": "Pumpcareers",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=pumpcareers.com",
-    "role": "Brand Designer",
+    "id": 919580791,
+    "company": "OpenAI",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
+    "role": "Head of Design, Enterprise Verticals",
+    "location": "San Francisco",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c",
+    "postedAt": "2026-12-16T18:34:51.758+00:00",
+    "postedDays": 0,
+    "source": "ashby"
+  },
+  {
+    "id": 1819649307,
+    "company": "Otter",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=otter.ai",
+    "role": "Staff Designer",
     "location": "San Francisco, CA",
     "area": "AI",
-    "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457880008",
-    "postedAt": "2026-12-15T14:39:44-05:00",
+    "url": "https://job-boards.greenhouse.io/otter/jobs/8783005002",
+    "postedAt": "2026-12-16T14:55:52-05:00",
     "postedDays": 0,
     "source": "greenhouse"
   },
   {
-    "id": 761625025,
-    "company": "Pumpcareers",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=pumpcareers.com",
-    "role": "Head Product Designer",
+    "id": 1915205014,
+    "company": "Robinhood",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
+    "role": "Senior Product Designer",
+    "location": "New York, NY",
+    "area": "Fintech",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469741?t=gh_src=&gh_jid=8469741",
+    "postedAt": "2026-12-16T16:15:58-05:00",
+    "postedDays": 0,
+    "source": "greenhouse"
+  },
+  {
+    "id": 732404778,
+    "company": "Robinhood",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
+    "role": "Senior Product Designer",
+    "location": "Menlo Park, CA",
+    "area": "Fintech",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469765?t=gh_src=&gh_jid=8469765",
+    "postedAt": "2026-12-16T16:18:41-05:00",
+    "postedDays": 0,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1406959219,
+    "company": "Robinhood",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
+    "role": "Staff Product Designer, App Experience & Vision",
+    "location": "Menlo Park, CA; New York, NY",
+    "area": "Fintech",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/6494244?t=gh_src=&gh_jid=6494244",
+    "postedAt": "2026-12-16T12:50:03-05:00",
+    "postedDays": 0,
+    "source": "greenhouse"
+  },
+  {
+    "id": 371065904,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
+    "role": "Senior Brand Designer",
     "location": "San Francisco, CA",
     "area": "AI",
-    "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457886008",
-    "postedAt": "2026-12-15T14:43:45-05:00",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8977239002?gh_jid=8977239002",
+    "postedAt": "2026-12-16T15:34:09-05:00",
     "postedDays": 0,
     "source": "greenhouse"
   },
   {
-    "id": 1970319086,
-    "company": "Twilio",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=twilio.com",
-    "role": "Staff Product Designer",
-    "location": "Remote - US",
+    "id": 553032863,
+    "company": "Geniusai",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=ramp.com",
+    "role": "Lead Designer, Growth Marketing",
+    "location": "NYC",
     "area": "AI",
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8310632",
-    "postedAt": "2026-12-15T15:31:11-05:00",
-    "postedDays": 0,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1772914101,
-    "company": "Chime",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=chime.com",
-    "role": "Principal User Researcher, Member Trust",
-    "location": "San Francisco, CA, USA",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/chime/jobs/8968641002?gh_jid=8968641002",
-    "postedAt": "2026-12-14T17:00:10-05:00",
+    "url": "https://jobs.ashbyhq.com/geniusai/06052494-fd01-4d4a-b44a-1b1bac5f6db3",
+    "postedAt": "2026-12-15T20:15:21.195+00:00",
     "postedDays": 1,
-    "source": "greenhouse"
+    "source": "ashby"
   },
   {
     "id": 1143166412,
@@ -120,15 +156,51 @@
     "source": "ashby"
   },
   {
-    "id": 724872628,
-    "company": "Newsbreak",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
+    "id": 1728661556,
+    "company": "Ole Management",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=olemanagement.com",
     "role": "Senior Product Designer",
-    "location": "Mountain View, California, United States",
+    "location": "Buenos Aires",
     "area": "AI",
-    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712782006",
-    "postedAt": "2026-12-14T14:40:36-05:00",
+    "url": "https://jobs.lever.co/ole-management/e98a581d-931a-4340-b988-2015b8c916de",
+    "postedAt": "2026-12-15T13:09:51.052Z",
     "postedDays": 1,
+    "source": "lever"
+  },
+  {
+    "id": 823077275,
+    "company": "Pumpcareers",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=pumpcareers.com",
+    "role": "Brand Designer",
+    "location": "San Francisco, CA",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457880008",
+    "postedAt": "2026-12-15T14:39:44-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 761625025,
+    "company": "Pumpcareers",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=pumpcareers.com",
+    "role": "Head Product Designer",
+    "location": "San Francisco, CA",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457886008",
+    "postedAt": "2026-12-15T14:43:45-05:00",
+    "postedDays": 1,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1772914101,
+    "company": "Chime",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=chime.com",
+    "role": "Principal User Researcher, Member Trust",
+    "location": "San Francisco, CA, USA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/chime/jobs/8968641002?gh_jid=8968641002",
+    "postedAt": "2026-12-14T17:00:10-05:00",
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -140,7 +212,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8229096003",
     "postedAt": "2026-12-14T04:34:47-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -152,7 +224,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8229095003",
     "postedAt": "2026-12-14T04:34:29-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -164,19 +236,7 @@
     "area": "Fintech",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896",
     "postedAt": "2026-12-14T16:01:48-05:00",
-    "postedDays": 1,
-    "source": "greenhouse"
-  },
-  {
-    "id": 461250084,
-    "company": "Robinhood",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
-    "role": "Staff Product Designer, Flagship Experience",
-    "location": "Menlo Park, CA; New York, NY",
-    "area": "Fintech",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/6494244?t=gh_src=&gh_jid=6494244",
-    "postedAt": "2026-12-14T12:04:27-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -188,7 +248,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/uptimeai/488cf027-4226-4796-99ec-641036cc4511",
     "postedAt": "2026-12-14T12:32:02.200+00:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "ashby"
   },
   {
@@ -200,7 +260,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/verkada/jobs/5317478007",
     "postedAt": "2026-12-14T14:58:33-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -212,25 +272,13 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271542007",
     "postedAt": "2026-12-14T16:21:56-05:00",
-    "postedDays": 1,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1319186718,
-    "company": "Nasdaq",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=braze.com",
-    "role": "UX Product Designer (Nasdaq AI Platform)",
-    "location": "Atlanta",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4546992009",
-    "postedAt": "2026-12-13T03:11:04-05:00",
     "postedDays": 2,
     "source": "greenhouse"
   },
   {
     "id": 992541162,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Architectural Designer",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -242,7 +290,7 @@
   {
     "id": 745858973,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "CMF Designer - Color, Material, and Finish (Starlink)",
     "location": "Bastrop, TX",
     "area": "AI",
@@ -254,7 +302,7 @@
   {
     "id": 1919418209,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Electrical Designer (Construction)",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -266,7 +314,7 @@
   {
     "id": 1353367062,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Graphic Designer (Starlink)",
     "location": "Bastrop, TX",
     "area": "AI",
@@ -278,7 +326,7 @@
   {
     "id": 1581179559,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Industrial Designer (Starlink)",
     "location": "Bastrop, TX",
     "area": "AI",
@@ -290,7 +338,7 @@
   {
     "id": 2086433650,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Lead PCB Designer (Starshield)",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -302,7 +350,7 @@
   {
     "id": 1785485244,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Mechanical Designer, Automation & Controls (Starship Launch Pad)",
     "location": "Starbase, TX",
     "area": "AI",
@@ -314,7 +362,7 @@
   {
     "id": 623524939,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "PCB Designer (Starlink)",
     "location": "Bastrop, TX",
     "area": "AI",
@@ -326,7 +374,7 @@
   {
     "id": 1054610219,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "PCB Designer (Starlink)",
     "location": "Redmond, WA",
     "area": "AI",
@@ -338,7 +386,7 @@
   {
     "id": 148432763,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "PCB Designer (Starmind)",
     "location": "Bastrop, TX",
     "area": "AI",
@@ -350,7 +398,7 @@
   {
     "id": 1298199724,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "PCB Designer (Starshield)",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -362,7 +410,7 @@
   {
     "id": 311752465,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "PCB Designer (Starship)",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -372,21 +420,9 @@
     "source": "greenhouse"
   },
   {
-    "id": 1522171541,
-    "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
-    "role": "RFIC Layout Designer (RFIC Engineering)",
-    "location": "Irvine, CA",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8642048002?gh_jid=8642048002",
-    "postedAt": "2026-12-12T18:48:43-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
     "id": 771046707,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "RFIC Layout Designer (RFIC Engineering)",
     "location": "Palo Alto, CA",
     "area": "AI",
@@ -396,9 +432,21 @@
     "source": "greenhouse"
   },
   {
+    "id": 1522171541,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
+    "role": "RFIC Layout Designer (RFIC Engineering)",
+    "location": "Irvine, CA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8642048002?gh_jid=8642048002",
+    "postedAt": "2026-12-12T18:48:43-05:00",
+    "postedDays": 3,
+    "source": "greenhouse"
+  },
+  {
     "id": 678736441,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "RFIC Layout Designer (RFIC Engineering)",
     "location": "Redmond, WA",
     "area": "AI",
@@ -410,7 +458,7 @@
   {
     "id": 1503115690,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "RFIC Layout Designer (Starshield Silicon)",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -422,7 +470,7 @@
   {
     "id": 1015248252,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Spaceport Designer, Architect (Starbase Development)",
     "location": "Starbase, TX",
     "area": "AI",
@@ -434,7 +482,7 @@
   {
     "id": 1663342268,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Spaceport Designer, Interior Design",
     "location": "Starbase, TX",
     "area": "AI",
@@ -446,7 +494,7 @@
   {
     "id": 2076003866,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Spatial Interior Designer (Starlink)",
     "location": "Bastrop, TX",
     "area": "AI",
@@ -456,21 +504,9 @@
     "source": "greenhouse"
   },
   {
-    "id": 276053061,
-    "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
-    "role": "Sr. Brand Designer",
-    "location": "San Francisco, CA",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8946055002?gh_jid=8946055002",
-    "postedAt": "2026-12-12T18:48:43-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
     "id": 16157603,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Sr. Graphic Designer, Marketing & Communications",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -482,7 +518,7 @@
   {
     "id": 1944689776,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Sr. Motion Designer",
     "location": "New York City, NY",
     "area": "AI",
@@ -492,13 +528,13 @@
     "source": "greenhouse"
   },
   {
-    "id": 72969656,
+    "id": 1595628302,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Sr. PCB Designer (Starlink)",
     "location": "Bastrop, TX",
     "area": "AI",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8662843002?gh_jid=8662843002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8931232002?gh_jid=8931232002",
     "postedAt": "2026-12-12T18:48:43-05:00",
     "postedDays": 3,
     "source": "greenhouse"
@@ -506,7 +542,7 @@
   {
     "id": 566023021,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Sr. PCB Designer (Starshield)",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -518,7 +554,7 @@
   {
     "id": 788863180,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Sr. PCB Designer (Starship)",
     "location": "Hawthorne, CA",
     "area": "AI",
@@ -530,7 +566,7 @@
   {
     "id": 783977560,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
     "location": "Palo Alto, CA",
     "area": "AI",
@@ -540,21 +576,9 @@
     "source": "greenhouse"
   },
   {
-    "id": 759908778,
-    "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
-    "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
-    "location": "Redmond, WA",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8642095002?gh_jid=8642095002",
-    "postedAt": "2026-12-12T18:48:43-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
     "id": 1096600496,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
     "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
     "location": "Irvine, CA",
     "area": "AI",
@@ -564,37 +588,13 @@
     "source": "greenhouse"
   },
   {
-    "id": 267619821,
+    "id": 759908778,
     "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
-    "role": "Sr. RFIC Layout Designer (Starshield Silicon)",
-    "location": "Hawthorne, CA",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
+    "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
+    "location": "Redmond, WA",
     "area": "AI",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8633426002?gh_jid=8633426002",
-    "postedAt": "2026-12-12T18:48:43-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 519903669,
-    "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
-    "role": "Sr. Spaceport Designer, Architect (Starbase Development)",
-    "location": "Starbase, TX",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8973210002?gh_jid=8973210002",
-    "postedAt": "2026-12-12T18:48:43-05:00",
-    "postedDays": 3,
-    "source": "greenhouse"
-  },
-  {
-    "id": 803961835,
-    "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anthropic.com",
-    "role": "Sr. Tooling Designer, Injection Molding",
-    "location": "Bastrop, TX",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8926166002?gh_jid=8926166002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8642095002?gh_jid=8642095002",
     "postedAt": "2026-12-12T18:48:43-05:00",
     "postedDays": 3,
     "source": "greenhouse"
