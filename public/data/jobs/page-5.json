@@ -1,125 +1,5 @@
 [
   {
-    "id": 1787924846,
-    "company": "Termgrid",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=squarespace.com",
-    "role": "Product Designer - Remote",
-    "location": "London",
-    "area": "AI",
-    "url": "https://jobs.lever.co/termgrid/7e1b5745-d4c1-4642-8cb9-ca1a6ec545bd",
-    "postedAt": "2026-12-04T11:57:21.322Z",
-    "postedDays": 15,
-    "source": "lever"
-  },
-  {
-    "id": 1616130699,
-    "company": "Faire",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=faire.com",
-    "role": "Staff Designer, Design Platform",
-    "location": "New York City, NY; San Francisco, CA",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/faire/jobs/8970093002?gh_jid=8970093002",
-    "postedAt": "2026-12-03T10:43:25-05:00",
-    "postedDays": 16,
-    "source": "greenhouse"
-  },
-  {
-    "id": 872578730,
-    "company": "Okx",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
-    "role": "Social & Motion Brand Designer",
-    "location": "London, England, United Kingdom; Remote Roles - EMEA",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8223101003",
-    "postedAt": "2026-12-03T01:57:00-05:00",
-    "postedDays": 16,
-    "source": "greenhouse"
-  },
-  {
-    "id": 74171024,
-    "company": "Scale AI",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=scale.com",
-    "role": "Staff Product Designer, Global Public Sector",
-    "location": "London, UK",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4565769005",
-    "postedAt": "2026-12-03T06:30:03-05:00",
-    "postedDays": 16,
-    "source": "greenhouse"
-  },
-  {
-    "id": 406476641,
-    "company": "Schemata",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=schemata.com",
-    "role": "Founding Designer",
-    "location": "San Francisco",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/Schemata/eaf3c7bf-0287-48f0-909f-9868b2749781",
-    "postedAt": "2026-12-03T15:22:23.019+00:00",
-    "postedDays": 16,
-    "source": "ashby"
-  },
-  {
-    "id": 1451474038,
-    "company": "Termgrid",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=squarespace.com",
-    "role": "Product Designer - Remote",
-    "location": "India",
-    "area": "AI",
-    "url": "https://jobs.lever.co/termgrid/9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad",
-    "postedAt": "2026-12-03T12:45:24.274Z",
-    "postedDays": 16,
-    "source": "lever"
-  },
-  {
-    "id": 1755623551,
-    "company": "Addepar1",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=robinhood.com",
-    "role": "Creative Designer",
-    "location": "Remote, USA",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8959984002",
-    "postedAt": "2026-12-01T14:13:38-05:00",
-    "postedDays": 17,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1058190908,
-    "company": "Affirm",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "Content Designer II",
-    "location": "Remote UK",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008481003",
-    "postedAt": "2026-12-01T14:26:48-05:00",
-    "postedDays": 17,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1437809983,
-    "company": "Affirm",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=affirm.com",
-    "role": "Visual Designer II",
-    "location": "Remote Canada",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7966043003",
-    "postedAt": "2026-12-01T14:26:48-05:00",
-    "postedDays": 17,
-    "source": "greenhouse"
-  },
-  {
-    "id": 1588938621,
-    "company": "Anyone Ai",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=notion.so",
-    "role": "AI-First UX/UI Graphic Designer  (100% remote)",
-    "location": "Argentina - Fully Remote",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/anyone-ai/f2363cc5-ea3e-4047-b7ae-f0bf5615d325",
-    "postedAt": "2026-12-02T05:37:09.359+00:00",
-    "postedDays": 17,
-    "source": "ashby"
-  },
-  {
     "id": 1719124681,
     "company": "Hud",
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=coreweave.com",
@@ -128,7 +8,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/hud/8e9bcc66-99ca-4ea1-8dc7-0dc80073a0ae",
     "postedAt": "2026-12-02T08:50:37.364+00:00",
-    "postedDays": 17,
+    "postedDays": 18,
     "source": "ashby"
   },
   {
@@ -140,7 +20,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/public/jobs/8222011003",
     "postedAt": "2026-12-02T01:58:51-05:00",
-    "postedDays": 17,
+    "postedDays": 18,
     "source": "greenhouse"
   },
   {
@@ -152,7 +32,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/airwallex/9e3fe3e8-0300-4b82-b351-a2620f294b74",
     "postedAt": "2026-12-01T01:34:13.190+00:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "ashby"
   },
   {
@@ -164,7 +44,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/airwallex/876be0a8-7dfc-4498-a0a2-514e367ca574",
     "postedAt": "2026-12-01T01:33:53.588+00:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "ashby"
   },
   {
@@ -176,7 +56,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8415042",
     "postedAt": "2026-12-01T10:13:09-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -188,7 +68,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8414041",
     "postedAt": "2026-12-01T10:12:31-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -200,7 +80,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8415065",
     "postedAt": "2026-12-01T10:13:38-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -212,7 +92,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8415032",
     "postedAt": "2026-12-01T10:12:44-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -224,7 +104,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8415037",
     "postedAt": "2026-12-01T10:12:55-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -236,7 +116,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/calm/jobs/8966813002",
     "postedAt": "2026-12-01T08:32:05-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -248,7 +128,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/constellationsoftwareinc/jobs/4729864006",
     "postedAt": "2026-11-30T21:42:44-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -260,7 +140,7 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004",
     "postedAt": "2026-12-01T05:32:35-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -272,7 +152,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/glance/jobs/8020128",
     "postedAt": "2026-12-01T02:06:08-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -284,7 +164,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/krafton/jobs/8931512002",
     "postedAt": "2026-12-01T09:34:36-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -296,7 +176,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/lightningai/jobs/8199243003",
     "postedAt": "2026-11-30T13:32:23-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -308,7 +188,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/microsoftcorporation/jobs/4418347009",
     "postedAt": "2026-11-30T19:28:13-05:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "greenhouse"
   },
   {
@@ -320,7 +200,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/snowflake/506940e8-ae10-4ce2-815a-ab5823dcbb94",
     "postedAt": "2026-12-01T16:31:51.090+00:00",
-    "postedDays": 18,
+    "postedDays": 19,
     "source": "ashby"
   },
   {
@@ -332,20 +212,8 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/geniusai/a0732d0d-73e0-4cfc-9593-41b8865b6324",
     "postedAt": "2026-11-30T02:12:34.044+00:00",
-    "postedDays": 19,
+    "postedDays": 20,
     "source": "ashby"
-  },
-  {
-    "id": 81548757,
-    "company": "Okx",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
-    "role": "Senior Product Designer, Growth",
-    "location": "Hong Kong, Hong Kong SAR",
-    "area": "AI",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8219479003",
-    "postedAt": "2026-11-30T11:42:26-05:00",
-    "postedDays": 19,
-    "source": "greenhouse"
   },
   {
     "id": 1988781662,
@@ -356,20 +224,20 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8219481003",
     "postedAt": "2026-11-30T11:43:44-05:00",
-    "postedDays": 19,
+    "postedDays": 20,
     "source": "greenhouse"
   },
   {
-    "id": 482427967,
-    "company": "St Labs",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=brex.com",
-    "role": "Senior Product Designer, Workflows",
-    "location": "NYC, NY",
+    "id": 81548757,
+    "company": "Okx",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "role": "Senior Product Designer, Growth",
+    "location": "Hong Kong, Hong Kong SAR",
     "area": "AI",
-    "url": "https://jobs.ashbyhq.com/st-labs/38265ed9-a33e-4360-9cd8-7bd1d4788ed9",
-    "postedAt": "2026-11-30T16:39:44.585+00:00",
-    "postedDays": 19,
-    "source": "ashby"
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8219479003",
+    "postedAt": "2026-11-30T11:42:26-05:00",
+    "postedDays": 20,
+    "source": "greenhouse"
   },
   {
     "id": 119917765,
@@ -380,20 +248,8 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/airwallex/f7875f0d-421c-4ab8-9837-e17ed078d108",
     "postedAt": "2026-11-26T03:49:45.836+00:00",
-    "postedDays": 23,
-    "source": "ashby"
-  },
-  {
-    "id": 1537687963,
-    "company": "Anybotics",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=anybotics.com",
-    "role": "Head of Design",
-    "location": "Zurich",
-    "area": "AI",
-    "url": "https://jobs.lever.co/anybotics/9236afb8-8439-4dee-98e9-9a2fe7e5dbcd",
-    "postedAt": "2026-11-25T12:45:12.329Z",
     "postedDays": 24,
-    "source": "lever"
+    "source": "ashby"
   },
   {
     "id": 49660811,
@@ -404,7 +260,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/decagon/1117aac8-58b5-4b24-bc82-849317a52719",
     "postedAt": "2026-11-24T19:20:58.998+00:00",
-    "postedDays": 24,
+    "postedDays": 25,
     "source": "ashby"
   },
   {
@@ -416,7 +272,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8044165003",
     "postedAt": "2026-11-25T01:21:55-05:00",
-    "postedDays": 24,
+    "postedDays": 25,
     "source": "greenhouse"
   },
   {
@@ -428,7 +284,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/8044141003",
     "postedAt": "2026-11-25T01:21:19-05:00",
-    "postedDays": 24,
+    "postedDays": 25,
     "source": "greenhouse"
   },
   {
@@ -440,7 +296,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4565768005",
     "postedAt": "2026-11-25T12:30:56-05:00",
-    "postedDays": 24,
+    "postedDays": 25,
     "source": "greenhouse"
   },
   {
@@ -452,7 +308,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/chalk/34e0bcd8-feaa-4fdd-b4f8-f26bbba45a54",
     "postedAt": "2026-11-23T20:16:38.993+00:00",
-    "postedDays": 25,
+    "postedDays": 26,
     "source": "ashby"
   },
   {
@@ -464,7 +320,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/endorlabs/jobs/4751731005",
     "postedAt": "2026-11-23T15:50:36-05:00",
-    "postedDays": 25,
+    "postedDays": 26,
     "source": "greenhouse"
   },
   {
@@ -476,7 +332,7 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
     "postedAt": "2026-11-23T14:28:10-05:00",
-    "postedDays": 25,
+    "postedDays": 26,
     "source": "greenhouse"
   },
   {
@@ -488,7 +344,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/reactor/3a6f49c3-912a-402d-b130-6ea3ec860417",
     "postedAt": "2026-11-24T02:00:57.254+00:00",
-    "postedDays": 25,
+    "postedDays": 26,
     "source": "ashby"
   },
   {
@@ -500,7 +356,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636",
     "postedAt": "2026-11-23T11:30:54-05:00",
-    "postedDays": 26,
+    "postedDays": 27,
     "source": "greenhouse"
   },
   {
@@ -512,7 +368,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/harvey/1d43719f-da4a-4cb8-8865-d971107bd1f2",
     "postedAt": "2026-11-21T00:23:19.346+00:00",
-    "postedDays": 28,
+    "postedDays": 29,
     "source": "ashby"
   },
   {
@@ -524,8 +380,20 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8070690?t=gh_src=&gh_jid=8070690",
     "postedAt": "2026-11-20T14:47:05-05:00",
-    "postedDays": 28,
+    "postedDays": 29,
     "source": "greenhouse"
+  },
+  {
+    "id": 1324833852,
+    "company": "Nubank",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
+    "role": "Head of Design, Global App Platforms",
+    "location": "Palo Alto",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/nubank/f259b325-0d6f-462f-96c5-da0e51ca9d0e",
+    "postedAt": "2026-11-20T04:55:55.259+00:00",
+    "postedDays": 30,
+    "source": "ashby"
   },
   {
     "id": 784306835,
@@ -536,7 +404,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/openai/919b3666-14c2-4c70-b28c-7a49fedc418e",
     "postedAt": "2026-11-19T17:38:47.691+00:00",
-    "postedDays": 30,
+    "postedDays": 31,
     "source": "ashby"
   },
   {
@@ -548,7 +416,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4724276005",
     "postedAt": "2026-11-18T19:40:55-05:00",
-    "postedDays": 30,
+    "postedDays": 31,
     "source": "greenhouse"
   },
   {
@@ -560,7 +428,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735360005",
     "postedAt": "2026-11-18T19:40:55-05:00",
-    "postedDays": 30,
+    "postedDays": 31,
     "source": "greenhouse"
   },
   {
@@ -572,7 +440,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4718917005",
     "postedAt": "2026-11-18T19:40:55-05:00",
-    "postedDays": 30,
+    "postedDays": 31,
     "source": "greenhouse"
   },
   {
@@ -584,7 +452,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4743989005",
     "postedAt": "2026-11-18T19:40:55-05:00",
-    "postedDays": 30,
+    "postedDays": 31,
     "source": "greenhouse"
   },
   {
@@ -596,7 +464,139 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/understood/jobs/8951342002",
     "postedAt": "2026-11-19T08:54:06-05:00",
-    "postedDays": 30,
+    "postedDays": 31,
     "source": "greenhouse"
+  },
+  {
+    "id": 570892537,
+    "company": "Zoox",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Senior Interior Designer, Robot Industrial Design",
+    "location": "Foster City, CA",
+    "area": "AI",
+    "url": "https://jobs.lever.co/zoox/a6f42eba-b4cf-4fc3-8c3a-775b5e7173fb",
+    "postedAt": "2026-11-18T19:05:16.781Z",
+    "postedDays": 31,
+    "source": "lever"
+  },
+  {
+    "id": 215541000,
+    "company": "Kenn",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=kenn.com",
+    "role": "UX Designer",
+    "location": "Remote",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/kenn/jobs/4463409009",
+    "postedAt": "2026-11-17T18:05:26-05:00",
+    "postedDays": 32,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1244252862,
+    "company": "Livex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=livex.com",
+    "role": "Senior Product Designer",
+    "location": "Palo Alto",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/livex/ffe2dc21-4691-4a30-ac1f-695089d41f58",
+    "postedAt": "2026-11-17T23:25:35.045+00:00",
+    "postedDays": 32,
+    "source": "ashby"
+  },
+  {
+    "id": 1951335403,
+    "company": "Nash",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nash.com",
+    "role": "AI Brand Design Lead",
+    "location": "Remote, US",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/Nash/f113934d-7ef9-4013-80df-a21f1fceac20",
+    "postedAt": "2026-11-18T08:05:39.057+00:00",
+    "postedDays": 32,
+    "source": "ashby"
+  },
+  {
+    "id": 410046875,
+    "company": "Zania",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=coinbase.com",
+    "role": "Staff Product Designer",
+    "location": "Palo Alto, CA",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/Zania/73b59cb0-e352-4550-a4dd-440878a1eae4",
+    "postedAt": "2026-11-18T08:06:29.597+00:00",
+    "postedDays": 32,
+    "source": "ashby"
+  },
+  {
+    "id": 983123849,
+    "company": "Figma",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "role": "Product Designer, Growth",
+    "location": "San Francisco, CA • New York, NY • United States",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004",
+    "postedAt": "2026-11-16T15:10:26-05:00",
+    "postedDays": 33,
+    "source": "greenhouse"
+  },
+  {
+    "id": 1606192627,
+    "company": "Gosuppli",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=gosuppli.com",
+    "role": "Product Designer",
+    "location": "Remote",
+    "area": "AI",
+    "url": "https://jobs.lever.co/gosuppli/eddc0d05-03e4-4970-a5f6-7da368c76c39",
+    "postedAt": "2026-11-16T20:06:11.078Z",
+    "postedDays": 33,
+    "source": "lever"
+  },
+  {
+    "id": 215842417,
+    "company": "Microsoftcorporation",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=microsoftcorporation.com",
+    "role": "Creative Director, MAI Creative Studio Lead",
+    "location": "Mountain View, CA, Redmond, WA, New York, NY",
+    "area": "AI",
+    "url": "https://job-boards.greenhouse.io/microsoftcorporation/jobs/4409180009",
+    "postedAt": "2026-11-16T19:31:25-05:00",
+    "postedDays": 33,
+    "source": "greenhouse"
+  },
+  {
+    "id": 895276319,
+    "company": "Ployai",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "Brand Designer",
+    "location": "San Francisco",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/ployai/36ad31d0-3330-459c-9b3c-b2a76d7b6387",
+    "postedAt": "2026-11-16T22:55:19.048+00:00",
+    "postedDays": 33,
+    "source": "ashby"
+  },
+  {
+    "id": 1589194416,
+    "company": "Within.ai",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=noise.xyz",
+    "role": "Founding Senior Brand Designer",
+    "location": "San Francisco (HQ)",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/within.ai/af23ea32-fec5-46b3-8d0c-f80ce8005cd2",
+    "postedAt": "2026-11-17T16:18:53.597+00:00",
+    "postedDays": 33,
+    "source": "ashby"
+  },
+  {
+    "id": 1955818997,
+    "company": "Zoox",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "role": "UX Designer Intern [Summer 2027]",
+    "location": "Foster City, CA",
+    "area": "AI",
+    "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
+    "postedAt": "2026-11-17T01:59:51.036Z",
+    "postedDays": 33,
+    "source": "lever"
   }
 ]
