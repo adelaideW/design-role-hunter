@@ -1,5 +1,17 @@
 [
   {
+    "id": 1861080774,
+    "company": "Baseten",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=baseten.co",
+    "role": "Brand Designer",
+    "location": "San Francisco",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/baseten/49ca4009-751f-456d-8506-16190e4b5ff7",
+    "postedAt": "2026-12-24T23:02:01.061+00:00",
+    "postedDays": 0,
+    "source": "ashby"
+  },
+  {
     "id": 2009955056,
     "company": "Databento",
     "logo": "https://www.google.com/s2/favicons?sz=64&domain=databento.com",
@@ -8,7 +20,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/databento/jobs/8497207",
     "postedAt": "2026-12-24T06:42:10-05:00",
-    "postedDays": 0,
+    "postedDays": 1,
     "source": "greenhouse"
   },
   {
@@ -20,7 +32,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/databento/jobs/8407374",
     "postedAt": "2026-12-24T06:42:10-05:00",
-    "postedDays": 0,
+    "postedDays": 1,
     "source": "greenhouse"
   },
   {
@@ -32,7 +44,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/databento/jobs/8302437",
     "postedAt": "2026-12-24T06:42:10-05:00",
-    "postedDays": 0,
+    "postedDays": 1,
     "source": "greenhouse"
   },
   {
@@ -44,8 +56,32 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/otter/jobs/8783005002",
     "postedAt": "2026-12-23T21:14:38-05:00",
-    "postedDays": 0,
+    "postedDays": 1,
     "source": "greenhouse"
+  },
+  {
+    "id": 1137219869,
+    "company": "Vizcom",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=baseten.co",
+    "role": "Product Designer (Growth)",
+    "location": "San Francisco",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/vizcom/e791c4c5-9111-417a-8a98-9e1694470d0e",
+    "postedAt": "2026-12-23T23:59:22.276+00:00",
+    "postedDays": 1,
+    "source": "ashby"
+  },
+  {
+    "id": 1022670093,
+    "company": "Vizcom",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=baseten.co",
+    "role": "Interaction Designer",
+    "location": "San Francisco",
+    "area": "AI",
+    "url": "https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6",
+    "postedAt": "2026-12-24T00:07:34.621+00:00",
+    "postedDays": 1,
+    "source": "ashby"
   },
   {
     "id": 1953269004,
@@ -56,7 +92,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8458612",
     "postedAt": "2026-12-23T11:06:38-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -68,7 +104,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8458700",
     "postedAt": "2026-12-23T11:07:12-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -80,55 +116,55 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8458696",
     "postedAt": "2026-12-23T11:06:54-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
     "id": 2088655864,
     "company": "Dept",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
     "role": "Designer - Toronto/Vancouver (6 month FTC)",
     "location": "Toronto; Ontario, Vancouver; British Columbia",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/dept/jobs/8509045",
     "postedAt": "2026-12-23T05:09:45-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
     "id": 947168446,
     "company": "Dept",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
     "role": "Design Lead (6m FTC)",
     "location": "Toronto, Vancouver",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/dept/jobs/8498912",
     "postedAt": "2026-12-23T11:42:04-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
     "id": 174278657,
     "company": "Dept",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
     "role": "Production Designer (6m FTC)",
     "location": "London, Manchester",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/dept/jobs/8493918",
     "postedAt": "2026-12-23T11:39:26-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
     "id": 177427220,
     "company": "Dept",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=zoox.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=openai.com",
     "role": "Senior UX/UI Designer (6 months FTC)",
     "location": "Toronto",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/dept/jobs/8506023",
     "postedAt": "2026-12-23T07:52:22-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -140,7 +176,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/glance/jobs/8020128",
     "postedAt": "2026-12-23T01:25:30-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -152,7 +188,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/heygen/jobs/5335151007",
     "postedAt": "2026-12-22T15:49:51-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -164,20 +200,8 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/mecka.ai/faaa11ca-a551-41b2-a640-5c310c6f14a3",
     "postedAt": "2026-12-23T02:02:02.512+00:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "ashby"
-  },
-  {
-    "id": 441633326,
-    "company": "Spacex",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
-    "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
-    "location": "Irvine, CA",
-    "area": "AI",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8997902002?gh_jid=8997902002",
-    "postedAt": "2026-12-22T21:13:35-05:00",
-    "postedDays": 1,
-    "source": "greenhouse"
   },
   {
     "id": 1115016762,
@@ -188,7 +212,19 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/spacex/jobs/8997908002?gh_jid=8997908002",
     "postedAt": "2026-12-22T21:13:39-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
+    "source": "greenhouse"
+  },
+  {
+    "id": 441633326,
+    "company": "Spacex",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=harvey.ai",
+    "role": "Sr. RFIC Layout Designer (RFIC Engineering)",
+    "location": "Irvine, CA",
+    "area": "AI",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997902002?gh_jid=8997902002",
+    "postedAt": "2026-12-22T21:13:35-05:00",
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -200,7 +236,7 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/spacex/jobs/8997907002?gh_jid=8997907002",
     "postedAt": "2026-12-22T21:13:37-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -212,7 +248,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/veocorporatecareers/jobs/6304831004",
     "postedAt": "2026-12-22T17:47:10-05:00",
-    "postedDays": 1,
+    "postedDays": 2,
     "source": "greenhouse"
   },
   {
@@ -224,7 +260,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/gusto/jobs/8111984",
     "postedAt": "2026-12-22T14:22:04-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -236,43 +272,43 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/interface-ai/3e046b57-1522-4ff0-b9dd-7b67554b1ff2",
     "postedAt": "2026-12-21T22:50:05.131+00:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "ashby"
   },
   {
     "id": 610699378,
     "company": "Okx",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=stripe.com",
     "role": "Senior Product Designer",
     "location": "Singapore, Singapore",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/6246527003",
     "postedAt": "2026-12-21T21:42:09-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
     "id": 66990489,
     "company": "Okx",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=stripe.com",
     "role": "Senior Product Designer, Web3",
     "location": "Singapore, Singapore",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/6278887003",
     "postedAt": "2026-12-21T21:42:09-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
     "id": 1451745585,
     "company": "Okx",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=figma.com",
+    "logo": "https://www.google.com/s2/favicons?sz=64&domain=stripe.com",
     "role": "Senior Product Designer, Web3",
     "location": "Hong Kong, Hong Kong SAR",
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/okx/jobs/7985087003",
     "postedAt": "2026-12-21T21:42:09-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -284,7 +320,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8120566",
     "postedAt": "2026-12-22T10:21:20-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -296,7 +332,7 @@
     "area": "AI",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636",
     "postedAt": "2026-12-22T10:21:21-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -308,7 +344,7 @@
     "area": "AI",
     "url": "https://boards.greenhouse.io/spacex/jobs/8996299002?gh_jid=8996299002",
     "postedAt": "2026-12-21T21:32:00-05:00",
-    "postedDays": 2,
+    "postedDays": 3,
     "source": "greenhouse"
   },
   {
@@ -320,7 +356,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/5c1813c0-6ea1-4b0a-b0f5-1616dfa66f67",
     "postedAt": "2026-12-21T07:04:11.669+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -332,7 +368,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/40fb88e2-3090-4d97-8a1f-532dea572b3d",
     "postedAt": "2026-12-21T07:04:02.296+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -344,7 +380,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/95eabade-b2d7-447d-b196-ce2e62d9ecd7",
     "postedAt": "2026-12-21T07:04:49.606+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -356,7 +392,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/74f7575f-9515-4b5c-a75f-39f08050a40c",
     "postedAt": "2026-12-21T07:04:33.906+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -368,7 +404,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/c8a45923-af0f-4570-a53d-7edac286a02d",
     "postedAt": "2026-12-21T07:04:03.964+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -380,7 +416,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/1546b14d-6bd3-4bb2-acd2-a36a11856b1e",
     "postedAt": "2026-12-21T07:04:22.919+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -392,7 +428,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/719f88bf-7c6d-4b6e-9058-18d8e15af377",
     "postedAt": "2026-12-21T07:04:16.266+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -404,7 +440,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/fb92928d-a488-4073-a340-b7cf3b85f4aa",
     "postedAt": "2026-12-21T07:04:32.117+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -416,7 +452,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/f56439fa-6214-43e0-b29c-2334f052cd8f",
     "postedAt": "2026-12-21T07:04:30.454+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -428,7 +464,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/af85459f-5539-4720-aa65-219ecbefbfd8",
     "postedAt": "2026-12-21T07:04:52.151+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -440,7 +476,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/1729d112-7969-4fc7-bc79-d6d6f02deeca",
     "postedAt": "2026-12-21T07:04:24.003+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -452,7 +488,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/3b664a5b-d0fc-4b8c-8bf2-b1656c363b29",
     "postedAt": "2026-12-21T07:04:06.554+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -464,7 +500,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/87da6e95-b5bc-49b5-99ec-aea44264bcd3",
     "postedAt": "2026-12-21T07:04:40.936+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -476,7 +512,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/7451bd8d-56cd-4ac3-9240-eb774486d576",
     "postedAt": "2026-12-21T07:04:47.506+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -488,7 +524,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/b0cdd6ab-6cdc-4746-8224-181fd6446a24",
     "postedAt": "2026-12-21T07:04:37.042+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -500,7 +536,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/f02d0053-0ae9-4992-bc96-b58979b2bfc7",
     "postedAt": "2026-12-21T07:04:09.328+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -512,7 +548,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/293cbe0c-b356-4f35-818f-cf657e7b1b0b",
     "postedAt": "2026-12-21T07:04:18.206+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -524,7 +560,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/3d7f263c-cab4-49dd-a473-8859d21facce",
     "postedAt": "2026-12-21T07:04:26.167+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -536,7 +572,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/340337a9-d986-4d41-b0ed-f6f2de5f2d24",
     "postedAt": "2026-12-21T07:04:43.765+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -548,7 +584,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/fab215d1-d747-495e-a895-8d9b8cdb0f80",
     "postedAt": "2026-12-21T07:04:38.547+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   },
   {
@@ -560,43 +596,7 @@
     "area": "AI",
     "url": "https://jobs.ashbyhq.com/actcareers/2030bd22-3959-4027-bf1a-1f46bd04e381",
     "postedAt": "2026-12-21T07:04:20.007+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 1679751641,
-    "company": "Actcareers",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
-    "role": "UX Designer, AI App",
-    "location": "New York, United States",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/actcareers/5135ab14-2876-4015-8bb1-5eed6e102b45",
-    "postedAt": "2026-12-21T07:04:28.053+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 521110336,
-    "company": "Actcareers",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
-    "role": "Interaction Designer, HCI",
-    "location": "Seoul, Korea",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/actcareers/c7b386c6-b3ea-4a85-9af7-5301591abc56",
-    "postedAt": "2026-12-21T07:04:44.805+00:00",
-    "postedDays": 3,
-    "source": "ashby"
-  },
-  {
-    "id": 243374319,
-    "company": "Actcareers",
-    "logo": "https://www.google.com/s2/favicons?sz=64&domain=nubank.com.br",
-    "role": "AI Phone - Product Designer",
-    "location": "United Kingdom",
-    "area": "AI",
-    "url": "https://jobs.ashbyhq.com/actcareers/161502f6-c00f-454b-a21c-ccc4d1ded41f",
-    "postedAt": "2026-12-21T06:57:16.271+00:00",
-    "postedDays": 3,
+    "postedDays": 4,
     "source": "ashby"
   }
 ]
